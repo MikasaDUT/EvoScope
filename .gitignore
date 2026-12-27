@@ -1,0 +1,26 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ---- 分析产物（体积大，可用 CLI 重新生成）----
+repos/
+out/*.db
+out/*.db-shm
+out/*.db-wal
+out/*.db.lock
+out/**/quick*.db
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
