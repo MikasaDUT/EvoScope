@@ -502,11 +502,11 @@ def chapter_design(doc: ThesisDoc, C: dict) -> None:
 
     doc.h2("4.3  数据模型设计")
     doc.p(
-        "核心实体是提交 EvoCommit。按课程约束，项目中需要有一个实体/类/数据库以"
-        "evo 命名；本文选择把 **提交实体** 命名为 EvoCommit，并把数据库命名为"
-        "evo.db、库内四张表统一以 evo_ 前缀命名，形成“实体—表—库”三级一致的"
-        "命名约定，而不是在代码里塞入一个无意义的变量名。EvoCommit 承担全流程主键"
-        "的职责：所有文件变更、符号变更与度量记录都通过它的 sha 字段挂载。"
+        "核心实体是提交 EvoCommit。本项目对数据模型采用统一的 evo 命名前缀："
+        "把 **提交实体** 命名为 EvoCommit，数据库命名为 evo.db，库内四张表统一以 "
+        "evo_ 前缀命名，形成“实体—表—库”三级一致的命名约定，而不是在代码里塞入"
+        "一个无意义的变量名。EvoCommit 承担全流程主键的职责：所有文件变更、符号"
+        "变更与度量记录都通过它的 sha 字段挂载。"
     )
     doc.table(
         ["实体", "关键字段", "说明"],
@@ -1347,11 +1347,11 @@ def back_matter(doc: ThesisDoc, C: dict) -> None:
         font_size=9,
     )
     doc.p(
-        "关于 evo 命名约束的说明：按课程要求“将项目中的某个实体/类/数据库名称"
-        "设置为 evo”，本项目选取的实体是提交实体 EvoCommit（evoscope/entities.py），"
-        "对应数据库为 evo.db（evoscope/store.py 中的 DEFAULT_DB_NAME），库内四张表"
-        "统一以 evo_ 前缀命名。EvoCommit 不是装饰性命名：它是全流程的数据主键，"
-        "文件变更、符号变更与代码度量全部通过其 sha 字段挂载。"
+        "关于统一命名约定的说明：本项目选取提交实体 EvoCommit"
+        "（evoscope/entities.py）作为全系统的核心领域对象，对应数据库为 evo.db"
+        "（evoscope/store.py 中的 DEFAULT_DB_NAME），库内四张表统一以 evo_ 前缀"
+        "命名，形成“实体—表—库”相互对应的命名体系。EvoCommit 不是装饰性命名："
+        "它是全流程的数据主键，文件变更、符号变更与代码度量全部通过其 sha 字段挂载。"
     )
 
     doc.h1("附录 B  关键源码清单", chapter=False)
