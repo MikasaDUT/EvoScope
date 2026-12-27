@@ -24,3 +24,6 @@ out/**/quick*.db
 Thumbs.db
 desktop.ini
 ~$*
+
+out/bench_figures/
+
