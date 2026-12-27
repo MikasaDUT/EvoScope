@@ -1,0 +1,4813 @@
+{
+  "overview": {
+    "commits": 6499,
+    "distinct_authors": 804,
+    "distinct_author_names": 790,
+    "first_commit": "2011-02-13",
+    "last_commit": "2026-12-26",
+    "span_days": 5795,
+    "span_years": 15.87,
+    "merge_commits": 1612,
+    "insertions": 305281,
+    "deletions": 274527,
+    "churn": 579808,
+    "file_change_rows": 9680,
+    "python_file_change_rows": 4574,
+    "distinct_files": 216,
+    "distinct_python_files": 68,
+    "api_deltas": 13702,
+    "api_added": 2922,
+    "api_removed": 2038,
+    "api_modified": 3604,
+    "api_renamed": 9,
+    "api_internal": 5129,
+    "public_api_deltas": 6001,
+    "breaking_changes": 1293,
+    "breaking_rate": 0.2155,
+    "avg_commit_churn": 89.2,
+    "avg_files_per_commit": 2.07,
+    "busiest_year": "2011",
+    "busiest_year_commits": 1288,
+    "intent_distribution": {
+      "chore": 2334,
+      "fix": 1057,
+      "merge": 1040,
+      "feature": 667,
+      "docs": 546,
+      "refactor": 407,
+      "test": 300,
+      "deps": 140,
+      "perf": 8
+    },
+    "bus_factor": 2,
+    "top1_share": 0.4844,
+    "top3_share": 0.6327,
+    "distinct_files_total": 216,
+    "dead_files": 99,
+    "dead_file_ratio": 0.4583,
+    "median_file_lifespan_days": 998.5,
+    "migrations_detected": 4,
+    "migration_symbols": 4,
+    "breaking_corrected": 1292,
+    "breaking_rate_corrected": 0.2153,
+    "deletion_spike_commits": 1,
+    "deletion_spike_symbols": 235,
+    "breaking_excluding_spikes": 1057,
+    "breaking_rate_excluding_spikes": 0.1761
+  },
+  "monthly": [
+    {
+      "ym": "2011-02",
+      "commits": 194,
+      "insertions": 6784,
+      "deletions": 2784,
+      "churn": 9568,
+      "authors": 3,
+      "net": 4000
+    },
+    {
+      "ym": "2011-03",
+      "commits": 14,
+      "insertions": 99,
+      "deletions": 36,
+      "churn": 135,
+      "authors": 3,
+      "net": 63
+    },
+    {
+      "ym": "2011-04",
+      "commits": 24,
+      "insertions": 1120,
+      "deletions": 181,
+      "churn": 1301,
+      "authors": 2,
+      "net": 939
+    },
+    {
+      "ym": "2011-05",
+      "commits": 121,
+      "insertions": 5946,
+      "deletions": 2576,
+      "churn": 8522,
+      "authors": 6,
+      "net": 3370
+    },
+    {
+      "ym": "2011-06",
+      "commits": 58,
+      "insertions": 3326,
+      "deletions": 524,
+      "churn": 3850,
+      "authors": 7,
+      "net": 2802
+    },
+    {
+      "ym": "2011-07",
+      "commits": 24,
+      "insertions": 2702,
+      "deletions": 110,
+      "churn": 2812,
+      "authors": 3,
+      "net": 2592
+    },
+    {
+      "ym": "2011-08",
+      "commits": 221,
+      "insertions": 6806,
+      "deletions": 2416,
+      "churn": 9222,
+      "authors": 22,
+      "net": 4390
+    },
+    {
+      "ym": "2011-09",
+      "commits": 105,
+      "insertions": 4566,
+      "deletions": 3629,
+      "churn": 8195,
+      "authors": 8,
+      "net": 937
+    },
+    {
+      "ym": "2011-10",
+      "commits": 233,
+      "insertions": 11409,
+      "deletions": 7403,
+      "churn": 18812,
+      "authors": 10,
+      "net": 4006
+    },
+    {
+      "ym": "2011-11",
+      "commits": 212,
+      "insertions": 11151,
+      "deletions": 4939,
+      "churn": 16090,
+      "authors": 20,
+      "net": 6212
+    },
+    {
+      "ym": "2011-12",
+      "commits": 82,
+      "insertions": 1203,
+      "deletions": 453,
+      "churn": 1656,
+      "authors": 8,
+      "net": 750
+    },
+    {
+      "ym": "2012-01",
+      "commits": 165,
+      "insertions": 2502,
+      "deletions": 1436,
+      "churn": 3938,
+      "authors": 20,
+      "net": 1066
+    },
+    {
+      "ym": "2012-02",
+      "commits": 123,
+      "insertions": 1893,
+      "deletions": 1388,
+      "churn": 3281,
+      "authors": 15,
+      "net": 505
+    },
+    {
+      "ym": "2012-03",
+      "commits": 100,
+      "insertions": 968,
+      "deletions": 560,
+      "churn": 1528,
+      "authors": 18,
+      "net": 408
+    },
+    {
+      "ym": "2012-04",
+      "commits": 40,
+      "insertions": 648,
+      "deletions": 358,
+      "churn": 1006,
+      "authors": 13,
+      "net": 290
+    },
+    {
+      "ym": "2012-05",
+      "commits": 164,
+      "insertions": 4114,
+      "deletions": 2983,
+      "churn": 7097,
+      "authors": 23,
+      "net": 1131
+    },
+    {
+      "ym": "2012-06",
+      "commits": 75,
+      "insertions": 21579,
+      "deletions": 574,
+      "churn": 22153,
+      "authors": 17,
+      "net": 21005
+    },
+    {
+      "ym": "2012-07",
+      "commits": 59,
+      "insertions": 1233,
+      "deletions": 447,
+      "churn": 1680,
+      "authors": 13,
+      "net": 786
+    },
+    {
+      "ym": "2012-08",
+      "commits": 129,
+      "insertions": 2700,
+      "deletions": 1456,
+      "churn": 4156,
+      "authors": 22,
+      "net": 1244
+    },
+    {
+      "ym": "2012-09",
+      "commits": 36,
+      "insertions": 541,
+      "deletions": 276,
+      "churn": 817,
+      "authors": 10,
+      "net": 265
+    },
+    {
+      "ym": "2012-10",
+      "commits": 67,
+      "insertions": 782,
+      "deletions": 338,
+      "churn": 1120,
+      "authors": 16,
+      "net": 444
+    },
+    {
+      "ym": "2012-11",
+      "commits": 59,
+      "insertions": 16642,
+      "deletions": 18486,
+      "churn": 35128,
+      "authors": 14,
+      "net": -1844
+    },
+    {
+      "ym": "2012-12",
+      "commits": 205,
+      "insertions": 8564,
+      "deletions": 17900,
+      "churn": 26464,
+      "authors": 23,
+      "net": -9336
+    },
+    {
+      "ym": "2013-01",
+      "commits": 102,
+      "insertions": 1102,
+      "deletions": 659,
+      "churn": 1761,
+      "authors": 27,
+      "net": 443
+    },
+    {
+      "ym": "2013-02",
+      "commits": 50,
+      "insertions": 440,
+      "deletions": 160,
+      "churn": 600,
+      "authors": 10,
+      "net": 280
+    },
+    {
+      "ym": "2013-03",
+      "commits": 69,
+      "insertions": 1735,
+      "deletions": 381,
+      "churn": 2116,
+      "authors": 17,
+      "net": 1354
+    },
+    {
+      "ym": "2013-04",
+      "commits": 73,
+      "insertions": 1214,
+      "deletions": 485,
+      "churn": 1699,
+      "authors": 21,
+      "net": 729
+    },
+    {
+      "ym": "2013-05",
+      "commits": 57,
+      "insertions": 1131,
+      "deletions": 342,
+      "churn": 1473,
+      "authors": 18,
+      "net": 789
+    },
+    {
+      "ym": "2013-06",
+      "commits": 34,
+      "insertions": 433,
+      "deletions": 119,
+      "churn": 552,
+      "authors": 11,
+      "net": 314
+    },
+    {
+      "ym": "2013-07",
+      "commits": 78,
+      "insertions": 1002,
+      "deletions": 501,
+      "churn": 1503,
+      "authors": 14,
+      "net": 501
+    },
+    {
+      "ym": "2013-08",
+      "commits": 40,
+      "insertions": 709,
+      "deletions": 270,
+      "churn": 979,
+      "authors": 10,
+      "net": 439
+    },
+    {
+      "ym": "2013-09",
+      "commits": 57,
+      "insertions": 2527,
+      "deletions": 447,
+      "churn": 2974,
+      "authors": 11,
+      "net": 2080
+    },
+    {
+      "ym": "2013-10",
+      "commits": 95,
+      "insertions": 11404,
+      "deletions": 7537,
+      "churn": 18941,
+      "authors": 18,
+      "net": 3867
+    },
+    {
+      "ym": "2013-11",
+      "commits": 50,
+      "insertions": 691,
+      "deletions": 301,
+      "churn": 992,
+      "authors": 14,
+      "net": 390
+    },
+    {
+      "ym": "2013-12",
+      "commits": 72,
+      "insertions": 16474,
+      "deletions": 15440,
+      "churn": 31914,
+      "authors": 13,
+      "net": 1034
+    },
+    {
+      "ym": "2014-01",
+      "commits": 66,
+      "insertions": 8523,
+      "deletions": 7890,
+      "churn": 16413,
+      "authors": 11,
+      "net": 633
+    },
+    {
+      "ym": "2014-02",
+      "commits": 24,
+      "insertions": 246,
+      "deletions": 122,
+      "churn": 368,
+      "authors": 8,
+      "net": 124
+    },
+    {
+      "ym": "2014-03",
+      "commits": 36,
+      "insertions": 1179,
+      "deletions": 351,
+      "churn": 1530,
+      "authors": 10,
+      "net": 828
+    },
+    {
+      "ym": "2014-04",
+      "commits": 32,
+      "insertions": 4807,
+      "deletions": 3273,
+      "churn": 8080,
+      "authors": 9,
+      "net": 1534
+    },
+    {
+      "ym": "2014-05",
+      "commits": 49,
+      "insertions": 478,
+      "deletions": 216,
+      "churn": 694,
+      "authors": 13,
+      "net": 262
+    },
+    {
+      "ym": "2014-06",
+      "commits": 22,
+      "insertions": 267,
+      "deletions": 167,
+      "churn": 434,
+      "authors": 8,
+      "net": 100
+    },
+    {
+      "ym": "2014-07",
+      "commits": 47,
+      "insertions": 1987,
+      "deletions": 1327,
+      "churn": 3314,
+      "authors": 12,
+      "net": 660
+    },
+    {
+      "ym": "2014-08",
+      "commits": 47,
+      "insertions": 715,
+      "deletions": 241,
+      "churn": 956,
+      "authors": 9,
+      "net": 474
+    },
+    {
+      "ym": "2014-09",
+      "commits": 44,
+      "insertions": 309,
+      "deletions": 137,
+      "churn": 446,
+      "authors": 14,
+      "net": 172
+    },
+    {
+      "ym": "2014-10",
+      "commits": 43,
+      "insertions": 246,
+      "deletions": 126,
+      "churn": 372,
+      "authors": 14,
+      "net": 120
+    },
+    {
+      "ym": "2014-11",
+      "commits": 27,
+      "insertions": 287,
+      "deletions": 72,
+      "churn": 359,
+      "authors": 10,
+      "net": 215
+    },
+    {
+      "ym": "2014-12",
+      "commits": 30,
+      "insertions": 1312,
+      "deletions": 453,
+      "churn": 1765,
+      "authors": 13,
+      "net": 859
+    },
+    {
+      "ym": "2015-01",
+      "commits": 26,
+      "insertions": 347,
+      "deletions": 185,
+      "churn": 532,
+      "authors": 7,
+      "net": 162
+    },
+    {
+      "ym": "2015-02",
+      "commits": 22,
+      "insertions": 2846,
+      "deletions": 2497,
+      "churn": 5343,
+      "authors": 10,
+      "net": 349
+    },
+    {
+      "ym": "2015-03",
+      "commits": 53,
+      "insertions": 714,
+      "deletions": 242,
+      "churn": 956,
+      "authors": 11,
+      "net": 472
+    },
+    {
+      "ym": "2015-04",
+      "commits": 57,
+      "insertions": 1280,
+      "deletions": 574,
+      "churn": 1854,
+      "authors": 11,
+      "net": 706
+    },
+    {
+      "ym": "2015-05",
+      "commits": 34,
+      "insertions": 738,
+      "deletions": 346,
+      "churn": 1084,
+      "authors": 12,
+      "net": 392
+    },
+    {
+      "ym": "2015-06",
+      "commits": 7,
+      "insertions": 14,
+      "deletions": 18,
+      "churn": 32,
+      "authors": 4,
+      "net": -4
+    },
+    {
+      "ym": "2015-07",
+      "commits": 20,
+      "insertions": 657,
+      "deletions": 183,
+      "churn": 840,
+      "authors": 7,
+      "net": 474
+    },
+    {
+      "ym": "2015-08",
+      "commits": 44,
+      "insertions": 254,
+      "deletions": 104,
+      "churn": 358,
+      "authors": 15,
+      "net": 150
+    },
+    {
+      "ym": "2015-09",
+      "commits": 21,
+      "insertions": 134,
+      "deletions": 115,
+      "churn": 249,
+      "authors": 10,
+      "net": 19
+    },
+    {
+      "ym": "2015-10",
+      "commits": 45,
+      "insertions": 3894,
+      "deletions": 1995,
+      "churn": 5889,
+      "authors": 12,
+      "net": 1899
+    },
+    {
+      "ym": "2015-11",
+      "commits": 53,
+      "insertions": 684,
+      "deletions": 409,
+      "churn": 1093,
+      "authors": 10,
+      "net": 275
+    },
+    {
+      "ym": "2015-12",
+      "commits": 49,
+      "insertions": 9186,
+      "deletions": 4374,
+      "churn": 13560,
+      "authors": 9,
+      "net": 4812
+    },
+    {
+      "ym": "2016-01",
+      "commits": 29,
+      "insertions": 267,
+      "deletions": 1067,
+      "churn": 1334,
+      "authors": 10,
+      "net": -800
+    },
+    {
+      "ym": "2016-02",
+      "commits": 86,
+      "insertions": 3561,
+      "deletions": 2881,
+      "churn": 6442,
+      "authors": 3,
+      "net": 680
+    },
+    {
+      "ym": "2016-03",
+      "commits": 46,
+      "insertions": 5141,
+      "deletions": 4410,
+      "churn": 9551,
+      "authors": 11,
+      "net": 731
+    },
+    {
+      "ym": "2016-04",
+      "commits": 40,
+      "insertions": 1392,
+      "deletions": 215,
+      "churn": 1607,
+      "authors": 13,
+      "net": 1177
+    },
+    {
+      "ym": "2016-05",
+      "commits": 24,
+      "insertions": 520,
+      "deletions": 109,
+      "churn": 629,
+      "authors": 10,
+      "net": 411
+    },
+    {
+      "ym": "2016-06",
+      "commits": 16,
+      "insertions": 142,
+      "deletions": 27,
+      "churn": 169,
+      "authors": 8,
+      "net": 115
+    },
+    {
+      "ym": "2016-07",
+      "commits": 26,
+      "insertions": 613,
+      "deletions": 331,
+      "churn": 944,
+      "authors": 11,
+      "net": 282
+    },
+    {
+      "ym": "2016-08",
+      "commits": 53,
+      "insertions": 2269,
+      "deletions": 505,
+      "churn": 2774,
+      "authors": 14,
+      "net": 1764
+    },
+    {
+      "ym": "2016-09",
+      "commits": 33,
+      "insertions": 352,
+      "deletions": 135,
+      "churn": 487,
+      "authors": 10,
+      "net": 217
+    },
+    {
+      "ym": "2016-10",
+      "commits": 33,
+      "insertions": 19406,
+      "deletions": 68,
+      "churn": 19474,
+      "authors": 9,
+      "net": 19338
+    },
+    {
+      "ym": "2016-11",
+      "commits": 78,
+      "insertions": 10264,
+      "deletions": 2965,
+      "churn": 13229,
+      "authors": 16,
+      "net": 7299
+    },
+    {
+      "ym": "2016-12",
+      "commits": 29,
+      "insertions": 541,
+      "deletions": 45,
+      "churn": 586,
+      "authors": 9,
+      "net": 496
+    },
+    {
+      "ym": "2017-01",
+      "commits": 82,
+      "insertions": 2845,
+      "deletions": 405,
+      "churn": 3250,
+      "authors": 11,
+      "net": 2440
+    },
+    {
+      "ym": "2017-02",
+      "commits": 45,
+      "insertions": 1001,
+      "deletions": 236,
+      "churn": 1237,
+      "authors": 12,
+      "net": 765
+    },
+    {
+      "ym": "2017-03",
+      "commits": 26,
+      "insertions": 513,
+      "deletions": 114,
+      "churn": 627,
+      "authors": 11,
+      "net": 399
+    },
+    {
+      "ym": "2017-04",
+      "commits": 27,
+      "insertions": 855,
+      "deletions": 150,
+      "churn": 1005,
+      "authors": 9,
+      "net": 705
+    },
+    {
+      "ym": "2017-05",
+      "commits": 257,
+      "insertions": 15224,
+      "deletions": 108213,
+      "churn": 123437,
+      "authors": 16,
+      "net": -92989
+    },
+    {
+      "ym": "2017-06",
+      "commits": 31,
+      "insertions": 494,
+      "deletions": 217,
+      "churn": 711,
+      "authors": 10,
+      "net": 277
+    },
+    {
+      "ym": "2017-07",
+      "commits": 30,
+      "insertions": 266,
+      "deletions": 68,
+      "churn": 334,
+      "authors": 13,
+      "net": 198
+    },
+    {
+      "ym": "2017-08",
+      "commits": 49,
+      "insertions": 297,
+      "deletions": 124,
+      "churn": 421,
+      "authors": 10,
+      "net": 173
+    },
+    {
+      "ym": "2017-09",
+      "commits": 44,
+      "insertions": 1245,
+      "deletions": 154,
+      "churn": 1399,
+      "authors": 2,
+      "net": 1091
+    },
+    {
+      "ym": "2017-10",
+      "commits": 22,
+      "insertions": 196,
+      "deletions": 30,
+      "churn": 226,
+      "authors": 8,
+      "net": 166
+    },
+    {
+      "ym": "2017-11",
+      "commits": 23,
+      "insertions": 470,
+      "deletions": 132,
+      "churn": 602,
+      "authors": 14,
+      "net": 338
+    },
+    {
+      "ym": "2017-12",
+      "commits": 2,
+      "insertions": 17,
+      "deletions": 4,
+      "churn": 21,
+      "authors": 1,
+      "net": 13
+    },
+    {
+      "ym": "2018-01",
+      "commits": 26,
+      "insertions": 1284,
+      "deletions": 641,
+      "churn": 1925,
+      "authors": 8,
+      "net": 643
+    },
+    {
+      "ym": "2018-02",
+      "commits": 17,
+      "insertions": 304,
+      "deletions": 157,
+      "churn": 461,
+      "authors": 6,
+      "net": 147
+    },
+    {
+      "ym": "2018-03",
+      "commits": 62,
+      "insertions": 519,
+      "deletions": 229,
+      "churn": 748,
+      "authors": 4,
+      "net": 290
+    },
+    {
+      "ym": "2018-04",
+      "commits": 6,
+      "insertions": 22,
+      "deletions": 22,
+      "churn": 44,
+      "authors": 5,
+      "net": 0
+    },
+    {
+      "ym": "2018-05",
+      "commits": 24,
+      "insertions": 1505,
+      "deletions": 791,
+      "churn": 2296,
+      "authors": 11,
+      "net": 714
+    },
+    {
+      "ym": "2018-06",
+      "commits": 25,
+      "insertions": 118,
+      "deletions": 79,
+      "churn": 197,
+      "authors": 10,
+      "net": 39
+    },
+    {
+      "ym": "2018-07",
+      "commits": 15,
+      "insertions": 155,
+      "deletions": 76,
+      "churn": 231,
+      "authors": 9,
+      "net": 79
+    },
+    {
+      "ym": "2018-08",
+      "commits": 11,
+      "insertions": 61,
+      "deletions": 78,
+      "churn": 139,
+      "authors": 6,
+      "net": -17
+    },
+    {
+      "ym": "2018-09",
+      "commits": 45,
+      "insertions": 3306,
+      "deletions": 2101,
+      "churn": 5407,
+      "authors": 10,
+      "net": 1205
+    },
+    {
+      "ym": "2018-10",
+      "commits": 21,
+      "insertions": 4414,
+      "deletions": 2496,
+      "churn": 6910,
+      "authors": 7,
+      "net": 1918
+    },
+    {
+      "ym": "2018-11",
+      "commits": 20,
+      "insertions": 235,
+      "deletions": 497,
+      "churn": 732,
+      "authors": 6,
+      "net": -262
+    },
+    {
+      "ym": "2018-12",
+      "commits": 10,
+      "insertions": 844,
+      "deletions": 190,
+      "churn": 1034,
+      "authors": 6,
+      "net": 654
+    },
+    {
+      "ym": "2019-01",
+      "commits": 10,
+      "insertions": 524,
+      "deletions": 510,
+      "churn": 1034,
+      "authors": 5,
+      "net": 14
+    },
+    {
+      "ym": "2019-02",
+      "commits": 14,
+      "insertions": 248,
+      "deletions": 357,
+      "churn": 605,
+      "authors": 9,
+      "net": -109
+    },
+    {
+      "ym": "2019-03",
+      "commits": 5,
+      "insertions": 116,
+      "deletions": 123,
+      "churn": 239,
+      "authors": 4,
+      "net": -7
+    },
+    {
+      "ym": "2019-04",
+      "commits": 15,
+      "insertions": 140,
+      "deletions": 15,
+      "churn": 155,
+      "authors": 6,
+      "net": 125
+    },
+    {
+      "ym": "2019-05",
+      "commits": 30,
+      "insertions": 2949,
+      "deletions": 2042,
+      "churn": 4991,
+      "authors": 12,
+      "net": 907
+    },
+    {
+      "ym": "2019-06",
+      "commits": 5,
+      "insertions": 7,
+      "deletions": 7,
+      "churn": 14,
+      "authors": 5,
+      "net": 0
+    },
+    {
+      "ym": "2019-07",
+      "commits": 17,
+      "insertions": 660,
+      "deletions": 490,
+      "churn": 1150,
+      "authors": 10,
+      "net": 170
+    },
+    {
+      "ym": "2019-08",
+      "commits": 49,
+      "insertions": 2129,
+      "deletions": 2369,
+      "churn": 4498,
+      "authors": 7,
+      "net": -240
+    },
+    {
+      "ym": "2019-09",
+      "commits": 174,
+      "insertions": 851,
+      "deletions": 706,
+      "churn": 1557,
+      "authors": 8,
+      "net": 145
+    },
+    {
+      "ym": "2019-10",
+      "commits": 5,
+      "insertions": 33,
+      "deletions": 33,
+      "churn": 66,
+      "authors": 5,
+      "net": 0
+    },
+    {
+      "ym": "2019-11",
+      "commits": 1,
+      "insertions": 1,
+      "deletions": 1,
+      "churn": 2,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2020-01",
+      "commits": 9,
+      "insertions": 178,
+      "deletions": 181,
+      "churn": 359,
+      "authors": 6,
+      "net": -3
+    },
+    {
+      "ym": "2020-02",
+      "commits": 16,
+      "insertions": 341,
+      "deletions": 327,
+      "churn": 668,
+      "authors": 8,
+      "net": 14
+    },
+    {
+      "ym": "2020-03",
+      "commits": 1,
+      "insertions": 17,
+      "deletions": 17,
+      "churn": 34,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2020-04",
+      "commits": 3,
+      "insertions": 86,
+      "deletions": 106,
+      "churn": 192,
+      "authors": 2,
+      "net": -20
+    },
+    {
+      "ym": "2020-05",
+      "commits": 4,
+      "insertions": 26,
+      "deletions": 11,
+      "churn": 37,
+      "authors": 4,
+      "net": 15
+    },
+    {
+      "ym": "2020-06",
+      "commits": 12,
+      "insertions": 46,
+      "deletions": 30,
+      "churn": 76,
+      "authors": 7,
+      "net": 16
+    },
+    {
+      "ym": "2020-07",
+      "commits": 1,
+      "insertions": 1,
+      "deletions": 0,
+      "churn": 1,
+      "authors": 1,
+      "net": 1
+    },
+    {
+      "ym": "2020-08",
+      "commits": 10,
+      "insertions": 450,
+      "deletions": 538,
+      "churn": 988,
+      "authors": 6,
+      "net": -88
+    },
+    {
+      "ym": "2020-09",
+      "commits": 5,
+      "insertions": 13,
+      "deletions": 5,
+      "churn": 18,
+      "authors": 5,
+      "net": 8
+    },
+    {
+      "ym": "2020-10",
+      "commits": 5,
+      "insertions": 142,
+      "deletions": 10,
+      "churn": 152,
+      "authors": 2,
+      "net": 132
+    },
+    {
+      "ym": "2020-11",
+      "commits": 17,
+      "insertions": 293,
+      "deletions": 1286,
+      "churn": 1579,
+      "authors": 8,
+      "net": -993
+    },
+    {
+      "ym": "2020-12",
+      "commits": 7,
+      "insertions": 109,
+      "deletions": 21,
+      "churn": 130,
+      "authors": 7,
+      "net": 88
+    },
+    {
+      "ym": "2021-01",
+      "commits": 4,
+      "insertions": 43,
+      "deletions": 4,
+      "churn": 47,
+      "authors": 3,
+      "net": 39
+    },
+    {
+      "ym": "2021-02",
+      "commits": 3,
+      "insertions": 33,
+      "deletions": 1,
+      "churn": 34,
+      "authors": 3,
+      "net": 32
+    },
+    {
+      "ym": "2021-03",
+      "commits": 6,
+      "insertions": 21,
+      "deletions": 10,
+      "churn": 31,
+      "authors": 4,
+      "net": 11
+    },
+    {
+      "ym": "2021-04",
+      "commits": 1,
+      "insertions": 1,
+      "deletions": 1,
+      "churn": 2,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2021-05",
+      "commits": 2,
+      "insertions": 23,
+      "deletions": 6,
+      "churn": 29,
+      "authors": 2,
+      "net": 17
+    },
+    {
+      "ym": "2021-06",
+      "commits": 1,
+      "insertions": 3,
+      "deletions": 3,
+      "churn": 6,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2021-07",
+      "commits": 13,
+      "insertions": 286,
+      "deletions": 74,
+      "churn": 360,
+      "authors": 11,
+      "net": 212
+    },
+    {
+      "ym": "2021-08",
+      "commits": 10,
+      "insertions": 86,
+      "deletions": 9,
+      "churn": 95,
+      "authors": 6,
+      "net": 77
+    },
+    {
+      "ym": "2021-09",
+      "commits": 7,
+      "insertions": 96,
+      "deletions": 37,
+      "churn": 133,
+      "authors": 6,
+      "net": 59
+    },
+    {
+      "ym": "2021-10",
+      "commits": 2,
+      "insertions": 12,
+      "deletions": 7,
+      "churn": 19,
+      "authors": 2,
+      "net": 5
+    },
+    {
+      "ym": "2021-11",
+      "commits": 8,
+      "insertions": 133,
+      "deletions": 30,
+      "churn": 163,
+      "authors": 6,
+      "net": 103
+    },
+    {
+      "ym": "2021-12",
+      "commits": 15,
+      "insertions": 79,
+      "deletions": 45,
+      "churn": 124,
+      "authors": 6,
+      "net": 34
+    },
+    {
+      "ym": "2022-01",
+      "commits": 11,
+      "insertions": 115,
+      "deletions": 16,
+      "churn": 131,
+      "authors": 5,
+      "net": 99
+    },
+    {
+      "ym": "2022-02",
+      "commits": 9,
+      "insertions": 192,
+      "deletions": 30,
+      "churn": 222,
+      "authors": 3,
+      "net": 162
+    },
+    {
+      "ym": "2022-03",
+      "commits": 2,
+      "insertions": 167,
+      "deletions": 180,
+      "churn": 347,
+      "authors": 1,
+      "net": -13
+    },
+    {
+      "ym": "2022-04",
+      "commits": 2,
+      "insertions": 2835,
+      "deletions": 2399,
+      "churn": 5234,
+      "authors": 1,
+      "net": 436
+    },
+    {
+      "ym": "2022-05",
+      "commits": 3,
+      "insertions": 45,
+      "deletions": 122,
+      "churn": 167,
+      "authors": 3,
+      "net": -77
+    },
+    {
+      "ym": "2022-06",
+      "commits": 12,
+      "insertions": 174,
+      "deletions": 87,
+      "churn": 261,
+      "authors": 6,
+      "net": 87
+    },
+    {
+      "ym": "2022-07",
+      "commits": 2,
+      "insertions": 3,
+      "deletions": 4,
+      "churn": 7,
+      "authors": 2,
+      "net": -1
+    },
+    {
+      "ym": "2022-09",
+      "commits": 2,
+      "insertions": 6,
+      "deletions": 6,
+      "churn": 12,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2022-10",
+      "commits": 4,
+      "insertions": 7,
+      "deletions": 5,
+      "churn": 12,
+      "authors": 4,
+      "net": 2
+    },
+    {
+      "ym": "2022-11",
+      "commits": 2,
+      "insertions": 2,
+      "deletions": 2,
+      "churn": 4,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2022-12",
+      "commits": 1,
+      "insertions": 2,
+      "deletions": 2,
+      "churn": 4,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2023-01",
+      "commits": 5,
+      "insertions": 44,
+      "deletions": 11,
+      "churn": 55,
+      "authors": 5,
+      "net": 33
+    },
+    {
+      "ym": "2023-02",
+      "commits": 1,
+      "insertions": 2,
+      "deletions": 2,
+      "churn": 4,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2023-03",
+      "commits": 3,
+      "insertions": 57,
+      "deletions": 21,
+      "churn": 78,
+      "authors": 3,
+      "net": 36
+    },
+    {
+      "ym": "2023-04",
+      "commits": 6,
+      "insertions": 26,
+      "deletions": 63,
+      "churn": 89,
+      "authors": 4,
+      "net": -37
+    },
+    {
+      "ym": "2023-05",
+      "commits": 7,
+      "insertions": 88,
+      "deletions": 27,
+      "churn": 115,
+      "authors": 3,
+      "net": 61
+    },
+    {
+      "ym": "2023-06",
+      "commits": 1,
+      "insertions": 1,
+      "deletions": 1,
+      "churn": 2,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2023-07",
+      "commits": 5,
+      "insertions": 37,
+      "deletions": 13,
+      "churn": 50,
+      "authors": 5,
+      "net": 24
+    },
+    {
+      "ym": "2023-08",
+      "commits": 23,
+      "insertions": 5767,
+      "deletions": 5663,
+      "churn": 11430,
+      "authors": 7,
+      "net": 104
+    },
+    {
+      "ym": "2023-09",
+      "commits": 6,
+      "insertions": 54,
+      "deletions": 13,
+      "churn": 67,
+      "authors": 4,
+      "net": 41
+    },
+    {
+      "ym": "2023-10",
+      "commits": 11,
+      "insertions": 57,
+      "deletions": 18,
+      "churn": 75,
+      "authors": 6,
+      "net": 39
+    },
+    {
+      "ym": "2023-11",
+      "commits": 12,
+      "insertions": 43,
+      "deletions": 8,
+      "churn": 51,
+      "authors": 8,
+      "net": 35
+    },
+    {
+      "ym": "2023-12",
+      "commits": 22,
+      "insertions": 191,
+      "deletions": 76,
+      "churn": 267,
+      "authors": 7,
+      "net": 115
+    },
+    {
+      "ym": "2024-01",
+      "commits": 3,
+      "insertions": 26,
+      "deletions": 6,
+      "churn": 32,
+      "authors": 3,
+      "net": 20
+    },
+    {
+      "ym": "2024-02",
+      "commits": 22,
+      "insertions": 106,
+      "deletions": 86,
+      "churn": 192,
+      "authors": 4,
+      "net": 20
+    },
+    {
+      "ym": "2024-03",
+      "commits": 7,
+      "insertions": 1631,
+      "deletions": 23,
+      "churn": 1654,
+      "authors": 2,
+      "net": 1608
+    },
+    {
+      "ym": "2024-04",
+      "commits": 9,
+      "insertions": 31,
+      "deletions": 22,
+      "churn": 53,
+      "authors": 5,
+      "net": 9
+    },
+    {
+      "ym": "2024-05",
+      "commits": 18,
+      "insertions": 477,
+      "deletions": 117,
+      "churn": 594,
+      "authors": 4,
+      "net": 360
+    },
+    {
+      "ym": "2024-07",
+      "commits": 6,
+      "insertions": 1415,
+      "deletions": 182,
+      "churn": 1597,
+      "authors": 3,
+      "net": 1233
+    },
+    {
+      "ym": "2024-08",
+      "commits": 2,
+      "insertions": 6,
+      "deletions": 6,
+      "churn": 12,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2024-09",
+      "commits": 11,
+      "insertions": 201,
+      "deletions": 94,
+      "churn": 295,
+      "authors": 4,
+      "net": 107
+    },
+    {
+      "ym": "2024-10",
+      "commits": 4,
+      "insertions": 14,
+      "deletions": 14,
+      "churn": 28,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2024-11",
+      "commits": 3,
+      "insertions": 6,
+      "deletions": 138,
+      "churn": 144,
+      "authors": 2,
+      "net": -132
+    },
+    {
+      "ym": "2024-12",
+      "commits": 1,
+      "insertions": 82,
+      "deletions": 187,
+      "churn": 269,
+      "authors": 1,
+      "net": -105
+    },
+    {
+      "ym": "2025-01",
+      "commits": 2,
+      "insertions": 6,
+      "deletions": 6,
+      "churn": 12,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2025-02",
+      "commits": 14,
+      "insertions": 591,
+      "deletions": 568,
+      "churn": 1159,
+      "authors": 7,
+      "net": 23
+    },
+    {
+      "ym": "2025-03",
+      "commits": 3,
+      "insertions": 19,
+      "deletions": 18,
+      "churn": 37,
+      "authors": 3,
+      "net": 1
+    },
+    {
+      "ym": "2025-04",
+      "commits": 4,
+      "insertions": 20,
+      "deletions": 19,
+      "churn": 39,
+      "authors": 4,
+      "net": 1
+    },
+    {
+      "ym": "2025-05",
+      "commits": 4,
+      "insertions": 40,
+      "deletions": 5,
+      "churn": 45,
+      "authors": 4,
+      "net": 35
+    },
+    {
+      "ym": "2025-06",
+      "commits": 13,
+      "insertions": 219,
+      "deletions": 101,
+      "churn": 320,
+      "authors": 9,
+      "net": 118
+    },
+    {
+      "ym": "2025-07",
+      "commits": 5,
+      "insertions": 26,
+      "deletions": 24,
+      "churn": 50,
+      "authors": 4,
+      "net": 2
+    },
+    {
+      "ym": "2025-08",
+      "commits": 4,
+      "insertions": 30,
+      "deletions": 16,
+      "churn": 46,
+      "authors": 3,
+      "net": 14
+    },
+    {
+      "ym": "2025-09",
+      "commits": 5,
+      "insertions": 15,
+      "deletions": 15,
+      "churn": 30,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2025-10",
+      "commits": 2,
+      "insertions": 6,
+      "deletions": 6,
+      "churn": 12,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2026-01",
+      "commits": 13,
+      "insertions": 191,
+      "deletions": 222,
+      "churn": 413,
+      "authors": 2,
+      "net": -31
+    },
+    {
+      "ym": "2026-02",
+      "commits": 14,
+      "insertions": 91,
+      "deletions": 68,
+      "churn": 159,
+      "authors": 4,
+      "net": 23
+    },
+    {
+      "ym": "2026-03",
+      "commits": 20,
+      "insertions": 108,
+      "deletions": 58,
+      "churn": 166,
+      "authors": 8,
+      "net": 50
+    },
+    {
+      "ym": "2026-04",
+      "commits": 18,
+      "insertions": 175,
+      "deletions": 372,
+      "churn": 547,
+      "authors": 6,
+      "net": -197
+    },
+    {
+      "ym": "2026-05",
+      "commits": 24,
+      "insertions": 1575,
+      "deletions": 584,
+      "churn": 2159,
+      "authors": 9,
+      "net": 991
+    },
+    {
+      "ym": "2026-06",
+      "commits": 13,
+      "insertions": 116,
+      "deletions": 68,
+      "churn": 184,
+      "authors": 4,
+      "net": 48
+    },
+    {
+      "ym": "2026-07",
+      "commits": 7,
+      "insertions": 20,
+      "deletions": 20,
+      "churn": 40,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2026-08",
+      "commits": 5,
+      "insertions": 5,
+      "deletions": 5,
+      "churn": 10,
+      "authors": 2,
+      "net": 0
+    },
+    {
+      "ym": "2026-09",
+      "commits": 2,
+      "insertions": 4,
+      "deletions": 4,
+      "churn": 8,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2026-10",
+      "commits": 1,
+      "insertions": 4,
+      "deletions": 4,
+      "churn": 8,
+      "authors": 1,
+      "net": 0
+    },
+    {
+      "ym": "2026-12",
+      "commits": 3,
+      "insertions": 32,
+      "deletions": 14,
+      "churn": 46,
+      "authors": 2,
+      "net": 18
+    }
+  ],
+  "intent": [
+    {
+      "intent": "chore",
+      "commits": 2334,
+      "churn": 200632,
+      "share": 0.3591321741806432
+    },
+    {
+      "intent": "fix",
+      "commits": 1057,
+      "churn": 77221,
+      "share": 0.162640406216341
+    },
+    {
+      "intent": "merge",
+      "commits": 1040,
+      "churn": 174610,
+      "share": 0.16002461917218033
+    },
+    {
+      "intent": "feature",
+      "commits": 667,
+      "churn": 35249,
+      "share": 0.10263117402677335
+    },
+    {
+      "intent": "docs",
+      "commits": 546,
+      "churn": 9048,
+      "share": 0.08401292506539468
+    },
+    {
+      "intent": "refactor",
+      "commits": 407,
+      "churn": 43161,
+      "share": 0.06262501923372826
+    },
+    {
+      "intent": "test",
+      "commits": 300,
+      "churn": 34692,
+      "share": 0.04616094783812894
+    },
+    {
+      "intent": "deps",
+      "commits": 140,
+      "churn": 4913,
+      "share": 0.021541775657793506
+    },
+    {
+      "intent": "perf",
+      "commits": 8,
+      "churn": 282,
+      "share": 0.0012309586090167718
+    }
+  ],
+  "api_kind": [
+    {
+      "kind": "ADDED",
+      "is_public": 0,
+      "count": 1794
+    },
+    {
+      "kind": "ADDED",
+      "is_public": 1,
+      "count": 1128
+    },
+    {
+      "kind": "INTERNAL",
+      "is_public": 0,
+      "count": 1557
+    },
+    {
+      "kind": "INTERNAL",
+      "is_public": 1,
+      "count": 3572
+    },
+    {
+      "kind": "MODIFIED",
+      "is_public": 0,
+      "count": 3052
+    },
+    {
+      "kind": "MODIFIED",
+      "is_public": 1,
+      "count": 552
+    },
+    {
+      "kind": "REMOVED",
+      "is_public": 0,
+      "count": 1297
+    },
+    {
+      "kind": "REMOVED",
+      "is_public": 1,
+      "count": 741
+    },
+    {
+      "kind": "RENAMED",
+      "is_public": 0,
+      "count": 1
+    },
+    {
+      "kind": "RENAMED",
+      "is_public": 1,
+      "count": 8
+    }
+  ],
+  "api_yearly": [
+    {
+      "year": "2011",
+      "ADDED": 510,
+      "REMOVED": 258,
+      "MODIFIED": 182,
+      "RENAMED": 5,
+      "INTERNAL": 735,
+      "breaking": 440,
+      "breaking_ratio": 0.4631578947368421
+    },
+    {
+      "year": "2012",
+      "ADDED": 325,
+      "REMOVED": 98,
+      "MODIFIED": 66,
+      "RENAMED": 1,
+      "INTERNAL": 631,
+      "breaking": 164,
+      "breaking_ratio": 0.33537832310838445
+    },
+    {
+      "year": "2013",
+      "ADDED": 93,
+      "REMOVED": 35,
+      "MODIFIED": 38,
+      "RENAMED": 0,
+      "INTERNAL": 548,
+      "breaking": 73,
+      "breaking_ratio": 0.4397590361445783
+    },
+    {
+      "year": "2014",
+      "ADDED": 49,
+      "REMOVED": 15,
+      "MODIFIED": 24,
+      "RENAMED": 0,
+      "INTERNAL": 275,
+      "breaking": 39,
+      "breaking_ratio": 0.4431818181818182
+    },
+    {
+      "year": "2015",
+      "ADDED": 41,
+      "REMOVED": 65,
+      "MODIFIED": 23,
+      "RENAMED": 0,
+      "INTERNAL": 263,
+      "breaking": 88,
+      "breaking_ratio": 0.6821705426356589
+    },
+    {
+      "year": "2016",
+      "ADDED": 14,
+      "REMOVED": 6,
+      "MODIFIED": 2,
+      "RENAMED": 0,
+      "INTERNAL": 307,
+      "breaking": 8,
+      "breaking_ratio": 0.36363636363636365
+    },
+    {
+      "year": "2017",
+      "ADDED": 45,
+      "REMOVED": 23,
+      "MODIFIED": 12,
+      "RENAMED": 2,
+      "INTERNAL": 221,
+      "breaking": 35,
+      "breaking_ratio": 0.4375
+    },
+    {
+      "year": "2018",
+      "ADDED": 15,
+      "REMOVED": 1,
+      "MODIFIED": 6,
+      "RENAMED": 0,
+      "INTERNAL": 159,
+      "breaking": 7,
+      "breaking_ratio": 0.3181818181818182
+    },
+    {
+      "year": "2019",
+      "ADDED": 0,
+      "REMOVED": 0,
+      "MODIFIED": 0,
+      "RENAMED": 0,
+      "INTERNAL": 113,
+      "breaking": 0,
+      "breaking_ratio": 0.0
+    },
+    {
+      "year": "2020",
+      "ADDED": 1,
+      "REMOVED": 1,
+      "MODIFIED": 0,
+      "RENAMED": 0,
+      "INTERNAL": 29,
+      "breaking": 1,
+      "breaking_ratio": 0.5
+    },
+    {
+      "year": "2021",
+      "ADDED": 7,
+      "REMOVED": 0,
+      "MODIFIED": 1,
+      "RENAMED": 0,
+      "INTERNAL": 34,
+      "breaking": 1,
+      "breaking_ratio": 0.125
+    },
+    {
+      "year": "2022",
+      "ADDED": 8,
+      "REMOVED": 0,
+      "MODIFIED": 10,
+      "RENAMED": 0,
+      "INTERNAL": 136,
+      "breaking": 10,
+      "breaking_ratio": 0.5555555555555556
+    },
+    {
+      "year": "2023",
+      "ADDED": 0,
+      "REMOVED": 235,
+      "MODIFIED": 0,
+      "RENAMED": 0,
+      "INTERNAL": 41,
+      "breaking": 235,
+      "breaking_ratio": 1.0
+    },
+    {
+      "year": "2024",
+      "ADDED": 10,
+      "REMOVED": 3,
+      "MODIFIED": 0,
+      "RENAMED": 0,
+      "INTERNAL": 34,
+      "breaking": 3,
+      "breaking_ratio": 0.23076923076923078
+    },
+    {
+      "year": "2025",
+      "ADDED": 0,
+      "REMOVED": 0,
+      "MODIFIED": 0,
+      "RENAMED": 0,
+      "INTERNAL": 7,
+      "breaking": 0,
+      "breaking_ratio": 0.0
+    },
+    {
+      "year": "2026",
+      "ADDED": 10,
+      "REMOVED": 1,
+      "MODIFIED": 188,
+      "RENAMED": 0,
+      "INTERNAL": 39,
+      "breaking": 189,
+      "breaking_ratio": 0.949748743718593
+    }
+  ],
+  "hotspots": [
+    {
+      "path": "requests/models.py",
+      "modifications": 1113,
+      "insertions": 10007,
+      "deletions": 9482,
+      "authors": 1113,
+      "churn": 19489,
+      "hotspot_score": 155378.1485312526
+    },
+    {
+      "path": "requests/sessions.py",
+      "modifications": 580,
+      "insertions": 5383,
+      "deletions": 3939,
+      "authors": 580,
+      "churn": 9322,
+      "hotspot_score": 55999.29285267806
+    },
+    {
+      "path": "requests/utils.py",
+      "modifications": 469,
+      "insertions": 6110,
+      "deletions": 3568,
+      "authors": 469,
+      "churn": 9678,
+      "hotspot_score": 46138.73164706633
+    },
+    {
+      "path": "requests/__init__.py",
+      "modifications": 274,
+      "insertions": 1251,
+      "deletions": 985,
+      "authors": 274,
+      "churn": 2236,
+      "hotspot_score": 12956.46309762043
+    },
+    {
+      "path": "requests/adapters.py",
+      "modifications": 254,
+      "insertions": 2081,
+      "deletions": 1953,
+      "authors": 254,
+      "churn": 4034,
+      "hotspot_score": 16132.499620331624
+    },
+    {
+      "path": "requests/api.py",
+      "modifications": 251,
+      "insertions": 1520,
+      "deletions": 1625,
+      "authors": 251,
+      "churn": 3145,
+      "hotspot_score": 14076.155192381193
+    },
+    {
+      "path": "requests/auth.py",
+      "modifications": 215,
+      "insertions": 2174,
+      "deletions": 1645,
+      "authors": 215,
+      "churn": 3819,
+      "hotspot_score": 13286.582517713123
+    },
+    {
+      "path": "requests/core.py",
+      "modifications": 173,
+      "insertions": 3202,
+      "deletions": 3446,
+      "authors": 173,
+      "churn": 6648,
+      "hotspot_score": 14105.60144056254
+    },
+    {
+      "path": "requests/cookies.py",
+      "modifications": 134,
+      "insertions": 1393,
+      "deletions": 1272,
+      "authors": 134,
+      "churn": 2665,
+      "hotspot_score": 6917.567491539205
+    },
+    {
+      "path": "requests/exceptions.py",
+      "modifications": 107,
+      "insertions": 502,
+      "deletions": 278,
+      "authors": 107,
+      "churn": 780,
+      "hotspot_score": 2988.3473693665533
+    },
+    {
+      "path": "requests/compat.py",
+      "modifications": 84,
+      "insertions": 236,
+      "deletions": 386,
+      "authors": 84,
+      "churn": 622,
+      "hotspot_score": 2094.9539374411074
+    },
+    {
+      "path": "requests/structures.py",
+      "modifications": 81,
+      "insertions": 1174,
+      "deletions": 1760,
+      "authors": 81,
+      "churn": 2934,
+      "hotspot_score": 4387.479230720072
+    }
+  ],
+  "authors": [
+    {
+      "author_name": "Kenneth Reitz",
+      "commits": 3148,
+      "churn": 368291,
+      "first": "2011-02-13 18:41:18+00:00",
+      "last": "2019-09-23 18:17:08+00:00",
+      "share": 0.4843822126480997,
+      "cum_share": 0.4843822126480997
+    },
+    {
+      "author_name": "Cory Benfield",
+      "commits": 610,
+      "churn": 71004,
+      "first": "2012-02-14 00:10:26+00:00",
+      "last": "2017-11-27 20:39:15+00:00",
+      "share": 0.09386059393752885,
+      "cum_share": 0.5782428065856285
+    },
+    {
+      "author_name": "Nate Prewitt",
+      "commits": 354,
+      "churn": 30844,
+      "first": "2016-06-28 01:58:15+00:00",
+      "last": "2026-12-26 21:35:46+00:00",
+      "share": 0.054469918448992155,
+      "cum_share": 0.6327127250346207
+    },
+    {
+      "author_name": "Ian Cordasco",
+      "commits": 313,
+      "churn": 29610,
+      "first": "2012-06-21 19:06:01+00:00",
+      "last": "2017-05-25 23:44:30+00:00",
+      "share": 0.0481612555777812,
+      "cum_share": 0.6808739806124019
+    },
+    {
+      "author_name": "Ian Stapleton Cordasco",
+      "commits": 104,
+      "churn": 4690,
+      "first": "2017-07-20 11:52:11+00:00",
+      "last": "2026-05-31 13:35:04+00:00",
+      "share": 0.016002461917218033,
+      "cum_share": 0.6968764425296199
+    },
+    {
+      "author_name": "dependabot[bot]",
+      "commits": 67,
+      "churn": 364,
+      "first": "2023-08-12 19:03:17+00:00",
+      "last": "2026-12-03 22:56:05+00:00",
+      "share": 0.010309278350515464,
+      "cum_share": 0.7071857208801353
+    },
+    {
+      "author_name": "Shivaram Lingamneni",
+      "commits": 45,
+      "churn": 1489,
+      "first": "2012-04-16 22:28:31+00:00",
+      "last": "2013-01-18 04:44:01+00:00",
+      "share": 0.006924142175719341,
+      "cum_share": 0.7141098630558547
+    },
+    {
+      "author_name": "Braulio Valdivielso Martínez",
+      "commits": 43,
+      "churn": 7949,
+      "first": "2015-11-23 19:52:06+00:00",
+      "last": "2016-04-11 18:03:23+00:00",
+      "share": 0.006616402523465148,
+      "cum_share": 0.7207262655793198
+    },
+    {
+      "author_name": "David Pursehouse",
+      "commits": 31,
+      "churn": 332,
+      "first": "2013-07-19 08:14:59+00:00",
+      "last": "2015-06-29 03:22:57+00:00",
+      "share": 0.004769964609939991,
+      "cum_share": 0.7254962301892598
+    },
+    {
+      "author_name": "Kevin Burke",
+      "commits": 28,
+      "churn": 537,
+      "first": "2013-06-12 22:53:09+00:00",
+      "last": "2016-04-21 15:12:05+00:00",
+      "share": 0.004308355131558701,
+      "cum_share": 0.7298045853208185
+    }
+  ],
+  "survival": [
+    {
+      "path": ".coveragerc",
+      "first_seen": "2016-02-02 12:24:05+00:00",
+      "last_seen": "2022-04-29 19:16:58+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2278
+    },
+    {
+      "path": ".env",
+      "first_seen": "2012-03-08 00:25:27+00:00",
+      "last_seen": "2012-12-17 17:55:40+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 284
+    },
+    {
+      "path": ".git-blame-ignore-revs",
+      "first_seen": "2022-04-29 21:39:22+00:00",
+      "last_seen": "2022-04-29 21:39:22+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".github/AI_POLICY.md",
+      "first_seen": "2026-05-31 13:35:04+00:00",
+      "last_seen": "2026-05-31 13:35:04+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "first_seen": "2026-02-14 00:06:57+00:00",
+      "last_seen": "2026-02-14 00:06:57+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".github/CODE_OF_CONDUCT.md",
+      "first_seen": "2020-01-19 15:41:09+00:00",
+      "last_seen": "2021-05-07 16:54:37+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 474
+    },
+    {
+      "path": ".github/CONTRIBUTING.md",
+      "first_seen": "2020-01-19 15:41:09+00:00",
+      "last_seen": "2026-07-09 15:10:39+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2362
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "first_seen": "2019-09-18 06:34:01+00:00",
+      "last_seen": "2020-12-09 14:03:57+00:00",
+      "touches": 4,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 448
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE.md",
+      "first_seen": "2017-05-27 21:01:09+00:00",
+      "last_seen": "2022-04-29 19:16:58+00:00",
+      "touches": 9,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1797
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/Bug_report.md",
+      "first_seen": "2018-05-13 20:51:44+00:00",
+      "last_seen": "2021-10-21 18:06:33+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1256
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/Custom.md",
+      "first_seen": "2018-05-13 20:51:44+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 9,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2240
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/Feature_request.md",
+      "first_seen": "2018-05-13 20:51:44+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 7,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2240
+    },
+    {
+      "path": ".github/SECURITY.md",
+      "first_seen": "2020-01-19 15:41:09+00:00",
+      "last_seen": "2024-12-12 23:38:45+00:00",
+      "touches": 4,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1789
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "first_seen": "2023-08-12 19:02:58+00:00",
+      "last_seen": "2026-06-24 22:40:12+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1047
+    },
+    {
+      "path": ".github/workflows/close-issues.yml",
+      "first_seen": "2023-09-13 14:33:58+00:00",
+      "last_seen": "2026-04-01 02:28:16+00:00",
+      "touches": 8,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 930
+    },
+    {
+      "path": ".github/workflows/codeql-analysis.yml",
+      "first_seen": "2020-10-01 14:19:34+00:00",
+      "last_seen": "2026-10-26 17:14:41+00:00",
+      "touches": 59,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2216
+    },
+    {
+      "path": ".github/workflows/lint.yml",
+      "first_seen": "2022-06-08 19:11:11+00:00",
+      "last_seen": "2026-12-03 22:56:05+00:00",
+      "touches": 46,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1639
+    },
+    {
+      "path": ".github/workflows/lock-issues.yml",
+      "first_seen": "2021-08-25 18:21:35+00:00",
+      "last_seen": "2026-08-25 00:45:57+00:00",
+      "touches": 16,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1825
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "first_seen": "2025-06-10 02:32:45+00:00",
+      "last_seen": "2026-12-03 22:56:05+00:00",
+      "touches": 29,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 541
+    },
+    {
+      "path": ".github/workflows/run-tests.yml",
+      "first_seen": "2020-11-11 18:29:13+00:00",
+      "last_seen": "2026-12-26 21:21:14+00:00",
+      "touches": 84,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2236
+    },
+    {
+      "path": ".github/workflows/typecheck.yml",
+      "first_seen": "2026-05-03 19:38:48+00:00",
+      "last_seen": "2026-12-03 22:56:05+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 214
+    },
+    {
+      "path": ".github/workflows/zizmor.yml",
+      "first_seen": "2026-04-01 02:28:16+00:00",
+      "last_seen": "2026-12-03 22:56:05+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 246
+    },
+    {
+      "path": ".gitignore",
+      "first_seen": "2011-02-13 18:53:15+00:00",
+      "last_seen": "2021-07-06 23:55:02+00:00",
+      "touches": 66,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3796
+    },
+    {
+      "path": ".idea/dictionaries/kmadac.xml",
+      "first_seen": "2013-12-02 21:40:26+00:00",
+      "last_seen": "2013-12-04 08:31:56+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1
+    },
+    {
+      "path": ".idea/misc.xml",
+      "first_seen": "2018-01-01 04:18:19+00:00",
+      "last_seen": "2018-01-01 06:43:13+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".idea/modules.xml",
+      "first_seen": "2018-01-01 04:18:19+00:00",
+      "last_seen": "2018-01-01 06:43:13+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".idea/requests_open_source.iml",
+      "first_seen": "2018-01-01 04:18:19+00:00",
+      "last_seen": "2018-01-01 06:43:13+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "first_seen": "2018-01-01 04:18:19+00:00",
+      "last_seen": "2018-01-01 06:43:13+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".idea/workspace.xml",
+      "first_seen": "2018-01-01 04:18:19+00:00",
+      "last_seen": "2018-01-01 06:43:13+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "first_seen": "2022-04-29 19:16:58+00:00",
+      "last_seen": "2026-09-02 18:15:52+00:00",
+      "touches": 22,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1586
+    },
+    {
+      "path": ".readthedocs.yaml",
+      "first_seen": "2023-12-15 20:59:56+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 5,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 198
+    },
+    {
+      "path": ".travis.yml",
+      "first_seen": "2012-02-24 03:14:31+00:00",
+      "last_seen": "2020-11-11 18:29:13+00:00",
+      "touches": 105,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 3183
+    },
+    {
+      "path": ".vscode/settings.json",
+      "first_seen": "2018-11-13 12:48:48+00:00",
+      "last_seen": "2018-11-13 12:53:16+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": ".workon",
+      "first_seen": "2012-03-25 07:56:00+00:00",
+      "last_seen": "2012-08-31 06:06:15+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 158
+    },
+    {
+      "path": "AUTHORS",
+      "first_seen": "2011-02-14 15:50:36+00:00",
+      "last_seen": "2011-11-19 21:19:40+00:00",
+      "touches": 103,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 278
+    },
+    {
+      "path": "AUTHORS.orig",
+      "first_seen": "2011-08-17 13:45:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 7,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 67
+    },
+    {
+      "path": "AUTHORS.rst",
+      "first_seen": "2011-11-18 19:48:28+00:00",
+      "last_seen": "2026-01-31 02:12:40+00:00",
+      "touches": 334,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5187
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "first_seen": "2017-05-27 00:32:06+00:00",
+      "last_seen": "2020-01-19 15:41:09+00:00",
+      "touches": 3,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 967
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "first_seen": "2015-11-20 11:29:35+00:00",
+      "last_seen": "2020-01-19 15:41:09+00:00",
+      "touches": 6,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1521
+    },
+    {
+      "path": "HACKING",
+      "first_seen": "2011-02-21 07:25:01+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 8,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 244
+    },
+    {
+      "path": "HISTORY.md",
+      "first_seen": "2018-09-17 10:06:08+00:00",
+      "last_seen": "2026-05-14 19:21:52+00:00",
+      "touches": 78,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2796
+    },
+    {
+      "path": "HISTORY.rst",
+      "first_seen": "2011-02-13 18:53:08+00:00",
+      "last_seen": "2018-10-28 11:20:07+00:00",
+      "touches": 472,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2813
+    },
+    {
+      "path": "LICENSE",
+      "first_seen": "2011-02-13 18:53:01+00:00",
+      "last_seen": "2020-08-27 18:09:01+00:00",
+      "touches": 29,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3482
+    },
+    {
+      "path": "MANIFEST.in",
+      "first_seen": "2011-02-14 07:45:09+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 42,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4885
+    },
+    {
+      "path": "Makefile",
+      "first_seen": "2011-09-07 22:10:09+00:00",
+      "last_seen": "2025-07-18 16:24:31+00:00",
+      "touches": 181,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5062
+    },
+    {
+      "path": "NOTICE",
+      "first_seen": "2011-02-14 13:55:24+00:00",
+      "last_seen": "2020-08-27 18:09:01+00:00",
+      "touches": 34,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 3482
+    },
+    {
+      "path": "Pipfile",
+      "first_seen": "2017-01-22 00:45:44+00:00",
+      "last_seen": "2020-11-11 18:29:13+00:00",
+      "touches": 45,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1389
+    },
+    {
+      "path": "Pipfile.lock",
+      "first_seen": "2017-01-22 00:45:44+00:00",
+      "last_seen": "2020-11-11 18:29:13+00:00",
+      "touches": 40,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1389
+    },
+    {
+      "path": "README",
+      "first_seen": "2011-02-13 18:41:18+00:00",
+      "last_seen": "2011-02-13 18:52:30+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "README.md",
+      "first_seen": "2018-09-17 09:59:57+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 211,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2767
+    },
+    {
+      "path": "README.rst",
+      "first_seen": "2011-02-13 18:56:54+00:00",
+      "last_seen": "2018-10-28 11:20:07+00:00",
+      "touches": 238,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2813
+    },
+    {
+      "path": "SECURITY.md",
+      "first_seen": "2019-09-18 06:37:03+00:00",
+      "last_seen": "2020-01-19 15:41:09+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 123
+    },
+    {
+      "path": "TODO.rst",
+      "first_seen": "2011-02-14 00:05:13+00:00",
+      "last_seen": "2011-02-14 05:14:50+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "_appveyor/install.ps1",
+      "first_seen": "2017-04-21 11:07:27+00:00",
+      "last_seen": "2020-11-11 18:29:13+00:00",
+      "touches": 10,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1300
+    },
+    {
+      "path": "_azure-pipelines/template-linux.yml",
+      "first_seen": "2018-11-09 20:20:08+00:00",
+      "last_seen": "2018-12-10 04:45:06+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 30
+    },
+    {
+      "path": "_azure-pipelines/template-windows.yml",
+      "first_seen": "2018-11-09 20:20:08+00:00",
+      "last_seen": "2018-12-10 04:45:06+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 30
+    },
+    {
+      "path": "_azure-pipelines/template.yml",
+      "first_seen": "2018-11-12 18:37:50+00:00",
+      "last_seen": "2018-12-10 04:31:09+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 27
+    },
+    {
+      "path": "appveyor.yml",
+      "first_seen": "2017-04-21 11:07:27+00:00",
+      "last_seen": "2020-11-11 18:29:13+00:00",
+      "touches": 30,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1300
+    },
+    {
+      "path": "azure-pipelines.yml",
+      "first_seen": "2018-11-09 20:20:08+00:00",
+      "last_seen": "2018-12-10 04:45:06+00:00",
+      "touches": 6,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 30
+    },
+    {
+      "path": "backup.py",
+      "first_seen": "2012-12-15 10:18:23+00:00",
+      "last_seen": "2012-12-17 14:57:13+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2
+    },
+    {
+      "path": "circle.yml",
+      "first_seen": "2017-05-27 23:44:54+00:00",
+      "last_seen": "2017-05-28 00:01:08+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "debian/changelog",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "debian/compat",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "debian/control",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "debian/docs",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "debian/pyversions",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "debian/rules",
+      "first_seen": "2011-05-26 19:37:31+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 9,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 150
+    },
+    {
+      "path": "docs/.api.rst.swo",
+      "first_seen": "2016-11-02 20:59:08+00:00",
+      "last_seen": "2017-01-05 06:17:22+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 63
+    },
+    {
+      "path": "docs/.nojekyll",
+      "first_seen": "2019-09-18 06:39:15+00:00",
+      "last_seen": "2019-09-18 06:39:15+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "docs/MANIFEST.in",
+      "first_seen": "2011-02-14 05:23:46+00:00",
+      "last_seen": "2016-03-13 09:24:47+00:00",
+      "touches": 7,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1854
+    },
+    {
+      "path": "docs/Makefile",
+      "first_seen": "2011-02-14 04:54:42+00:00",
+      "last_seen": "2026-05-07 22:27:46+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5561
+    },
+    {
+      "path": "docs/_static/custom.css",
+      "first_seen": "2017-06-11 22:10:05+00:00",
+      "last_seen": "2026-04-14 17:58:28+00:00",
+      "touches": 23,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3228
+    },
+    {
+      "path": "docs/_static/konami.js",
+      "first_seen": "2016-02-19 11:08:38+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1642
+    },
+    {
+      "path": "docs/_static/native.js",
+      "first_seen": "2018-09-10 10:26:52+00:00",
+      "last_seen": "2019-08-20 04:26:51+00:00",
+      "touches": 10,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 343
+    },
+    {
+      "path": "docs/_static/requests-logo-small.jpg",
+      "first_seen": "2019-09-18 09:33:15+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 335
+    },
+    {
+      "path": "docs/_static/requests-logo-small.png",
+      "first_seen": "2017-03-01 19:52:34+00:00",
+      "last_seen": "2019-09-18 09:33:15+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 930
+    },
+    {
+      "path": "docs/_static/requests-sidebar.jpg",
+      "first_seen": "2019-09-18 09:33:15+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 335
+    },
+    {
+      "path": "docs/_static/requests-sidebar.png",
+      "first_seen": "2011-06-23 09:16:13+00:00",
+      "last_seen": "2021-09-02 15:53:46+00:00",
+      "touches": 5,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 3724
+    },
+    {
+      "path": "docs/_templates/hacks.html",
+      "first_seen": "2016-02-19 06:23:31+00:00",
+      "last_seen": "2026-04-11 19:39:24+00:00",
+      "touches": 32,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 3704
+    },
+    {
+      "path": "docs/_templates/layout.html",
+      "first_seen": "2015-12-04 12:06:14+00:00",
+      "last_seen": "2016-03-13 09:24:47+00:00",
+      "touches": 7,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 99
+    },
+    {
+      "path": "docs/_templates/sidebar.html",
+      "first_seen": "2026-04-11 19:39:24+00:00",
+      "last_seen": "2026-04-11 19:39:24+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "docs/_templates/sidebarintro.html",
+      "first_seen": "2011-05-16 03:19:19+00:00",
+      "last_seen": "2026-04-11 19:39:24+00:00",
+      "touches": 170,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 5444
+    },
+    {
+      "path": "docs/_templates/sidebarlogo.html",
+      "first_seen": "2011-05-16 03:19:19+00:00",
+      "last_seen": "2026-04-11 19:39:24+00:00",
+      "touches": 132,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 5444
+    },
+    {
+      "path": "docs/_themes/.gitignore",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2011-05-22 18:16:48+00:00",
+      "touches": 2,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 7
+    },
+    {
+      "path": "docs/_themes/LICENSE",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2012-08-18 16:15:03+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 461
+    },
+    {
+      "path": "docs/_themes/README.rst",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 15,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/flask_theme_support.py",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2011-05-22 18:16:48+00:00",
+      "touches": 2,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 7
+    },
+    {
+      "path": "docs/_themes/kr/layout.html",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 25,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr/relations.html",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr/static/flasky.css_t",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 23,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr/static/small_flask.css",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2011-11-13 05:51:40+00:00",
+      "touches": 14,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 182
+    },
+    {
+      "path": "docs/_themes/kr/theme.conf",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 8,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr_small/layout.html",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr_small/static/flasky.css_t",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 8,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/_themes/kr_small/theme.conf",
+      "first_seen": "2011-05-15 04:38:59+00:00",
+      "last_seen": "2016-03-03 20:44:21+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1754
+    },
+    {
+      "path": "docs/api.py",
+      "first_seen": "2011-05-16 00:46:28+00:00",
+      "last_seen": "2011-05-16 01:01:44+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "docs/api.rst",
+      "first_seen": "2011-05-16 01:01:44+00:00",
+      "last_seen": "2026-03-05 20:14:29+00:00",
+      "touches": 113,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5407
+    },
+    {
+      "path": "docs/community/extensions.rst",
+      "first_seen": "2017-09-04 19:44:57+00:00",
+      "last_seen": "2017-09-04 19:46:24+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "docs/community/faq.rst",
+      "first_seen": "2011-08-15 02:07:15+00:00",
+      "last_seen": "2026-05-07 22:27:46+00:00",
+      "touches": 81,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5379
+    },
+    {
+      "path": "docs/community/out-there.rst",
+      "first_seen": "2011-10-18 00:41:40+00:00",
+      "last_seen": "2026-05-07 22:27:46+00:00",
+      "touches": 52,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5315
+    },
+    {
+      "path": "docs/community/recommended.rst",
+      "first_seen": "2015-04-13 15:39:23+00:00",
+      "last_seen": "2021-06-01 04:23:54+00:00",
+      "touches": 25,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2240
+    },
+    {
+      "path": "docs/community/release-process.rst",
+      "first_seen": "2015-04-25 00:28:23+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 14,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1942
+    },
+    {
+      "path": "docs/community/sponsors.rst",
+      "first_seen": "2018-03-08 20:28:41+00:00",
+      "last_seen": "2019-08-20 04:57:00+00:00",
+      "touches": 29,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 529
+    },
+    {
+      "path": "docs/community/support.rst",
+      "first_seen": "2011-08-15 02:07:15+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 45,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3291
+    },
+    {
+      "path": "docs/community/updates.rst",
+      "first_seen": "2011-08-15 02:07:15+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 34,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3291
+    },
+    {
+      "path": "docs/community/vulnerabilities.rst",
+      "first_seen": "2015-03-17 20:07:28+00:00",
+      "last_seen": "2024-12-12 23:38:45+00:00",
+      "touches": 18,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3558
+    },
+    {
+      "path": "docs/conf.py",
+      "first_seen": "2011-02-14 04:54:42+00:00",
+      "last_seen": "2026-04-11 19:39:24+00:00",
+      "touches": 76,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5535
+    },
+    {
+      "path": "docs/dev/authors.rst",
+      "first_seen": "2011-08-15 02:07:15+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 13,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3291
+    },
+    {
+      "path": "docs/dev/contributing.rst",
+      "first_seen": "2015-04-25 20:39:00+00:00",
+      "last_seen": "2026-05-07 22:27:46+00:00",
+      "touches": 65,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4030
+    },
+    {
+      "path": "docs/dev/internals.rst",
+      "first_seen": "2011-05-16 00:46:28+00:00",
+      "last_seen": "2015-12-18 09:14:13+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1677
+    },
+    {
+      "path": "docs/dev/philosophy.rst",
+      "first_seen": "2012-12-23 06:51:23+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 23,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2795
+    },
+    {
+      "path": "docs/dev/todo.rst",
+      "first_seen": "2011-06-23 07:30:22+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 79,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3344
+    },
+    {
+      "path": "docs/index.rst",
+      "first_seen": "2011-02-14 04:54:42+00:00",
+      "last_seen": "2026-04-23 20:53:48+00:00",
+      "touches": 266,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5547
+    },
+    {
+      "path": "docs/make.bat",
+      "first_seen": "2011-02-14 04:54:42+00:00",
+      "last_seen": "2026-05-07 22:27:46+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5561
+    },
+    {
+      "path": "docs/requirements.txt",
+      "first_seen": "2013-11-18 02:38:15+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 11,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3878
+    },
+    {
+      "path": "docs/user/advanced.rst",
+      "first_seen": "2011-05-16 00:46:28+00:00",
+      "last_seen": "2026-05-09 18:51:50+00:00",
+      "touches": 423,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5472
+    },
+    {
+      "path": "docs/user/authentication.rst",
+      "first_seen": "2012-12-17 19:25:21+00:00",
+      "last_seen": "2025-06-08 17:47:55+00:00",
+      "touches": 39,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4555
+    },
+    {
+      "path": "docs/user/faq.rst",
+      "first_seen": "2011-08-15 01:16:04+00:00",
+      "last_seen": "2011-08-15 02:07:15+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "docs/user/install.rst",
+      "first_seen": "2011-05-16 00:46:28+00:00",
+      "last_seen": "2023-08-12 18:37:15+00:00",
+      "touches": 85,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4471
+    },
+    {
+      "path": "docs/user/intro.rst",
+      "first_seen": "2011-05-16 00:46:36+00:00",
+      "last_seen": "2020-08-18 22:13:59+00:00",
+      "touches": 33,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 3382
+    },
+    {
+      "path": "docs/user/quickstart.rst",
+      "first_seen": "2011-05-16 00:46:28+00:00",
+      "last_seen": "2026-03-03 19:59:47+00:00",
+      "touches": 320,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5405
+    },
+    {
+      "path": "dummyserver/__init__.py",
+      "first_seen": "2015-11-24 22:08:38+00:00",
+      "last_seen": "2015-11-25 13:05:21+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "dummyserver/server.py",
+      "first_seen": "2015-11-24 22:08:38+00:00",
+      "last_seen": "2015-11-25 13:05:21+00:00",
+      "touches": 3,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/LICENSE",
+      "first_seen": "2019-09-23 18:17:08+00:00",
+      "last_seen": "2019-09-23 20:08:40+00:00",
+      "touches": 2,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/deepmind-kr.jpg",
+      "first_seen": "2019-09-18 09:10:03+00:00",
+      "last_seen": "2019-09-23 20:08:40+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 5
+    },
+    {
+      "path": "ext/flourish.jpg",
+      "first_seen": "2019-09-18 09:25:59+00:00",
+      "last_seen": "2019-09-23 20:08:40+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 5
+    },
+    {
+      "path": "ext/flourish.png",
+      "first_seen": "2019-09-18 07:19:23+00:00",
+      "last_seen": "2019-09-18 09:25:59+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/flower-of-life.jpg",
+      "first_seen": "2019-09-18 07:28:35+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 6,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2401
+    },
+    {
+      "path": "ext/kr-compressed.png",
+      "first_seen": "2019-09-18 09:41:33+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2401
+    },
+    {
+      "path": "ext/kr.png",
+      "first_seen": "2019-09-18 09:37:03+00:00",
+      "last_seen": "2019-09-18 09:37:03+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/license.png",
+      "first_seen": "2019-09-18 08:25:17+00:00",
+      "last_seen": "2019-09-18 09:40:18+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/psf-compressed.png",
+      "first_seen": "2019-09-18 09:41:33+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2401
+    },
+    {
+      "path": "ext/psf.png",
+      "first_seen": "2019-09-18 09:40:18+00:00",
+      "last_seen": "2019-09-18 09:40:18+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/requests-logo-compressed.png",
+      "first_seen": "2019-09-18 09:41:33+00:00",
+      "last_seen": "2019-09-18 09:41:33+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/requests-logo.ai",
+      "first_seen": "2011-06-23 07:30:32+00:00",
+      "last_seen": "2016-11-24 00:58:18+00:00",
+      "touches": 6,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1980
+    },
+    {
+      "path": "ext/requests-logo.png",
+      "first_seen": "2019-09-18 07:25:21+00:00",
+      "last_seen": "2019-09-18 08:35:29+00:00",
+      "touches": 4,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "ext/requests-logo.svg",
+      "first_seen": "2014-04-16 15:11:35+00:00",
+      "last_seen": "2016-11-24 00:58:18+00:00",
+      "touches": 4,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 952
+    },
+    {
+      "path": "ext/ss-compressed.png",
+      "first_seen": "2019-09-18 09:41:33+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2401
+    },
+    {
+      "path": "ext/ss.png",
+      "first_seen": "2019-09-18 08:35:29+00:00",
+      "last_seen": "2026-04-15 18:30:57+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2401
+    },
+    {
+      "path": "invokefile.py",
+      "first_seen": "2013-03-22 19:21:04+00:00",
+      "last_seen": "2013-07-16 06:20:28+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 115
+    },
+    {
+      "path": "pyproject.toml",
+      "first_seen": "2022-04-29 19:16:58+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 18,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1500
+    },
+    {
+      "path": "pytest.ini",
+      "first_seen": "2017-05-24 17:04:56+00:00",
+      "last_seen": "2022-04-29 19:16:58+00:00",
+      "touches": 8,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1801
+    },
+    {
+      "path": "reqs.txt",
+      "first_seen": "2011-02-13 18:53:25+00:00",
+      "last_seen": "2011-12-14 15:43:41+00:00",
+      "touches": 22,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 303
+    },
+    {
+      "path": "requests/__about__.py",
+      "first_seen": "2017-05-25 23:44:30+00:00",
+      "last_seen": "2017-05-26 00:07:38+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "requests/__init__.py",
+      "first_seen": "2011-02-13 18:53:25+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 275,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4564
+    },
+    {
+      "path": "requests/__version__.py",
+      "first_seen": "2017-05-25 15:31:38+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 72,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2271
+    },
+    {
+      "path": "requests/_bug.py",
+      "first_seen": "2017-03-23 12:22:55+00:00",
+      "last_seen": "2017-05-27 20:49:48+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 65
+    },
+    {
+      "path": "requests/_config.py",
+      "first_seen": "2011-09-26 00:57:29+00:00",
+      "last_seen": "2011-10-23 00:25:27+00:00",
+      "touches": 7,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 26
+    },
+    {
+      "path": "requests/_internal_utils.py",
+      "first_seen": "2016-09-27 04:41:01+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 11,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2511
+    },
+    {
+      "path": "requests/_oauth.py",
+      "first_seen": "2012-06-29 00:20:26+00:00",
+      "last_seen": "2012-11-27 19:47:17+00:00",
+      "touches": 7,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 151
+    },
+    {
+      "path": "requests/adapters.py",
+      "first_seen": "2012-12-15 09:33:48+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 255,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 3893
+    },
+    {
+      "path": "requests/api.py",
+      "first_seen": "2011-05-14 18:21:42+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 253,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4474
+    },
+    {
+      "path": "requests/async.py",
+      "first_seen": "2011-02-19 16:13:10+00:00",
+      "last_seen": "2012-11-27 01:27:35+00:00",
+      "touches": 62,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 646
+    },
+    {
+      "path": "requests/auth.py",
+      "first_seen": "2011-10-23 14:56:04+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 219,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4312
+    },
+    {
+      "path": "requests/cacert.pem",
+      "first_seen": "2012-06-28 22:58:00+00:00",
+      "last_seen": "2017-05-27 20:41:54+00:00",
+      "touches": 20,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1793
+    },
+    {
+      "path": "requests/certs.py",
+      "first_seen": "2012-06-28 22:58:00+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 19,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4062
+    },
+    {
+      "path": "requests/compat.py",
+      "first_seen": "2012-01-23 05:34:31+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 85,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4220
+    },
+    {
+      "path": "requests/compat.py.orig",
+      "first_seen": "2012-12-02 09:08:57+00:00",
+      "last_seen": "2012-12-15 09:33:44+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 13
+    },
+    {
+      "path": "requests/config.py",
+      "first_seen": "2011-05-22 17:27:17+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 44,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 154
+    },
+    {
+      "path": "requests/cookies.py",
+      "first_seen": "2012-05-02 00:00:19+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 137,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4120
+    },
+    {
+      "path": "requests/core.py",
+      "first_seen": "2011-02-13 18:53:25+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 177,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 252
+    },
+    {
+      "path": "requests/defaults.py",
+      "first_seen": "2011-10-23 00:25:27+00:00",
+      "last_seen": "2012-12-17 08:09:07+00:00",
+      "touches": 60,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 421
+    },
+    {
+      "path": "requests/exceptions.py",
+      "first_seen": "2011-05-20 16:20:17+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 109,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4468
+    },
+    {
+      "path": "requests/help.py",
+      "first_seen": "2017-05-27 20:49:48+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 28,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2269
+    },
+    {
+      "path": "requests/hooks.py",
+      "first_seen": "2011-08-17 03:57:44+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 55,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4379
+    },
+    {
+      "path": "requests/hooks/__init__.py",
+      "first_seen": "2011-08-23 21:30:50+00:00",
+      "last_seen": "2011-09-01 16:22:12+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 8
+    },
+    {
+      "path": "requests/hooks/args.py",
+      "first_seen": "2011-08-23 21:39:07+00:00",
+      "last_seen": "2011-09-01 16:22:12+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 8
+    },
+    {
+      "path": "requests/hooks/post_request.py",
+      "first_seen": "2011-08-23 21:39:07+00:00",
+      "last_seen": "2011-09-01 16:22:12+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 8
+    },
+    {
+      "path": "requests/hooks/pre_request.py",
+      "first_seen": "2011-08-23 21:39:07+00:00",
+      "last_seen": "2011-09-01 16:22:12+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 8
+    },
+    {
+      "path": "requests/hooks/response.py",
+      "first_seen": "2011-08-23 21:39:07+00:00",
+      "last_seen": "2011-09-01 16:22:12+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 8
+    },
+    {
+      "path": "requests/models.py",
+      "first_seen": "2011-05-14 18:21:42+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 1115,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4474
+    },
+    {
+      "path": "requests/monkeys.py",
+      "first_seen": "2011-05-14 18:21:42+00:00",
+      "last_seen": "2011-11-19 21:19:40+00:00",
+      "touches": 23,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 189
+    },
+    {
+      "path": "requests/packages.py",
+      "first_seen": "2017-05-27 13:37:09+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 10,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 2269
+    },
+    {
+      "path": "requests/patches.py",
+      "first_seen": "2011-05-14 18:21:42+00:00",
+      "last_seen": "2011-10-23 20:15:06+00:00",
+      "touches": 6,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 162
+    },
+    {
+      "path": "requests/safe_mode.py",
+      "first_seen": "2012-05-09 18:47:29+00:00",
+      "last_seen": "2012-11-27 20:42:11+00:00",
+      "touches": 12,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 202
+    },
+    {
+      "path": "requests/session.py",
+      "first_seen": "2011-08-15 20:01:26+00:00",
+      "last_seen": "2011-08-17 02:15:03+00:00",
+      "touches": 3,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1
+    },
+    {
+      "path": "requests/sessions.py",
+      "first_seen": "2011-08-17 02:15:03+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 583,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4379
+    },
+    {
+      "path": "requests/settings.py",
+      "first_seen": "2011-05-20 16:54:42+00:00",
+      "last_seen": "2011-05-22 17:27:17+00:00",
+      "touches": 4,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2
+    },
+    {
+      "path": "requests/status_codes.py",
+      "first_seen": "2011-08-13 18:50:59+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 68,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4383
+    },
+    {
+      "path": "requests/structures.py",
+      "first_seen": "2011-04-15 22:00:10+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 84,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4502
+    },
+    {
+      "path": "requests/utils.py",
+      "first_seen": "2011-08-17 05:23:49+00:00",
+      "last_seen": "2023-08-13 21:46:13+00:00",
+      "touches": 473,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 4379
+    },
+    {
+      "path": "requirements-dev.txt",
+      "first_seen": "2020-11-11 18:29:13+00:00",
+      "last_seen": "2026-04-15 03:04:46+00:00",
+      "touches": 24,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1980
+    },
+    {
+      "path": "requirements-to-freeze.txt",
+      "first_seen": "2016-02-19 04:57:30+00:00",
+      "last_seen": "2017-01-22 00:45:44+00:00",
+      "touches": 8,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 337
+    },
+    {
+      "path": "requirements.txt",
+      "first_seen": "2011-12-13 19:37:25+00:00",
+      "last_seen": "2018-10-28 11:20:07+00:00",
+      "touches": 77,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 2510
+    },
+    {
+      "path": "setup.cfg",
+      "first_seen": "2013-11-13 19:09:49+00:00",
+      "last_seen": "2026-01-31 02:25:55+00:00",
+      "touches": 21,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 4461
+    },
+    {
+      "path": "src/requests/__init__.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 11,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/__version__.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-14 19:21:52+00:00",
+      "touches": 16,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1004
+    },
+    {
+      "path": "src/requests/_internal_utils.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 4,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/_types.py",
+      "first_seen": "2026-05-03 19:38:48+00:00",
+      "last_seen": "2026-06-09 15:45:59+00:00",
+      "touches": 7,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 36
+    },
+    {
+      "path": "src/requests/adapters.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 25,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/api.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/auth.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/certs.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-01-30 21:10:27+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 900
+    },
+    {
+      "path": "src/requests/compat.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 12,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/cookies.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 3,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/exceptions.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 6,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/help.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 5,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/hooks.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 3,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/models.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-12-26 21:35:46+00:00",
+      "touches": 22,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1230
+    },
+    {
+      "path": "src/requests/packages.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2024-07-01 05:16:41+00:00",
+      "touches": 9,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 322
+    },
+    {
+      "path": "src/requests/py.typed",
+      "first_seen": "2026-05-03 19:38:48+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 1,
+      "last_change_type": "A",
+      "deleted": false,
+      "lifespan_days": 0
+    },
+    {
+      "path": "src/requests/sessions.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-06-08 17:33:26+00:00",
+      "touches": 11,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1029
+    },
+    {
+      "path": "src/requests/status_codes.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 7,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/structures.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-05-03 19:38:48+00:00",
+      "touches": 2,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 993
+    },
+    {
+      "path": "src/requests/utils.py",
+      "first_seen": "2023-08-13 21:46:13+00:00",
+      "last_seen": "2026-12-26 21:35:46+00:00",
+      "touches": 28,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 1230
+    },
+    {
+      "path": "t.py",
+      "first_seen": "2012-12-02 09:08:57+00:00",
+      "last_seen": "2012-12-15 04:06:56+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 12
+    },
+    {
+      "path": "t2.py",
+      "first_seen": "2012-12-02 09:08:57+00:00",
+      "last_seen": "2012-12-15 04:06:56+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 12
+    },
+    {
+      "path": "tasks.py",
+      "first_seen": "2013-03-22 19:21:04+00:00",
+      "last_seen": "2013-10-24 13:53:00+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 215
+    },
+    {
+      "path": "test",
+      "first_seen": "2012-12-02 09:08:57+00:00",
+      "last_seen": "2012-12-15 04:06:56+00:00",
+      "touches": 3,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 12
+    },
+    {
+      "path": "test.py",
+      "first_seen": "2012-03-08 00:25:27+00:00",
+      "last_seen": "2012-03-08 00:54:53+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "test_requests.org",
+      "first_seen": "2012-12-17 12:27:25+00:00",
+      "last_seen": "2012-12-17 12:29:33+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "test_suite.sh",
+      "first_seen": "2011-02-17 18:14:03+00:00",
+      "last_seen": "2011-02-19 06:03:39+00:00",
+      "touches": 5,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 1
+    },
+    {
+      "path": "testserver/.server.py.swo",
+      "first_seen": "2015-11-25 13:05:21+00:00",
+      "last_seen": "2015-11-25 13:15:51+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 0
+    },
+    {
+      "path": "testserver/__init__.py",
+      "first_seen": "2015-11-25 13:05:21+00:00",
+      "last_seen": "2016-03-03 21:00:08+00:00",
+      "touches": 2,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 99
+    },
+    {
+      "path": "testserver/server.py",
+      "first_seen": "2015-11-25 13:05:21+00:00",
+      "last_seen": "2016-03-03 21:00:08+00:00",
+      "touches": 12,
+      "last_change_type": "D",
+      "deleted": true,
+      "lifespan_days": 99
+    },
+    {
+      "path": "tox.ini",
+      "first_seen": "2011-02-18 00:38:40+00:00",
+      "last_seen": "2026-02-06 15:02:46+00:00",
+      "touches": 57,
+      "last_change_type": "M",
+      "deleted": false,
+      "lifespan_days": 5467
+    }
+  ],
+  "unstable_symbols": [
+    {
+      "symbol": "request",
+      "changes": 36,
+      "removed": 1,
+      "modified": 35
+    },
+    {
+      "symbol": "Session.request",
+      "changes": 36,
+      "removed": 1,
+      "modified": 35
+    },
+    {
+      "symbol": "post",
+      "changes": 31,
+      "removed": 1,
+      "modified": 30
+    },
+    {
+      "symbol": "put",
+      "changes": 28,
+      "removed": 1,
+      "modified": 27
+    },
+    {
+      "symbol": "get",
+      "changes": 21,
+      "removed": 1,
+      "modified": 20
+    },
+    {
+      "symbol": "head",
+      "changes": 19,
+      "removed": 1,
+      "modified": 18
+    },
+    {
+      "symbol": "SessionRedirectMixin.resolve_redirects",
+      "changes": 18,
+      "removed": 1,
+      "modified": 17
+    },
+    {
+      "symbol": "delete",
+      "changes": 17,
+      "removed": 1,
+      "modified": 16
+    },
+    {
+      "symbol": "Response.iter_lines",
+      "changes": 15,
+      "removed": 1,
+      "modified": 14
+    },
+    {
+      "symbol": "Request.send",
+      "changes": 11,
+      "removed": 1,
+      "modified": 10
+    }
+  ],
+  "metrics_trend": [
+    {
+      "quarter": "2011Q1",
+      "avg_complexity": 1.8075714285714286,
+      "max_complexity": 14.614285714285714,
+      "avg_function_length": 10.322085714285715,
+      "annotation_coverage": 0.0,
+      "files": 3
+    },
+    {
+      "quarter": "2011Q2",
+      "avg_complexity": 0.8216621621621621,
+      "max_complexity": 1.7027027027027026,
+      "avg_function_length": 5.942945945945946,
+      "annotation_coverage": 0.0,
+      "files": 9
+    },
+    {
+      "quarter": "2011Q3",
+      "avg_complexity": 1.7407208121827409,
+      "max_complexity": 3.9746192893401013,
+      "avg_function_length": 10.958685279187817,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2011Q4",
+      "avg_complexity": 1.5713520710059168,
+      "max_complexity": 4.0325443786982245,
+      "avg_function_length": 10.32660946745562,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2012Q1",
+      "avg_complexity": 3.875446902654868,
+      "max_complexity": 18.075221238938052,
+      "avg_function_length": 20.402442477876104,
+      "annotation_coverage": 0.0,
+      "files": 13
+    },
+    {
+      "quarter": "2012Q2",
+      "avg_complexity": 4.424801020408163,
+      "max_complexity": 22.693877551020407,
+      "avg_function_length": 21.123775510204084,
+      "annotation_coverage": 0.0,
+      "files": 16
+    },
+    {
+      "quarter": "2012Q3",
+      "avg_complexity": 4.100331730769231,
+      "max_complexity": 20.673076923076923,
+      "avg_function_length": 19.183278846153843,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2012Q4",
+      "avg_complexity": 3.430172077922078,
+      "max_complexity": 14.931818181818182,
+      "avg_function_length": 16.451737012987017,
+      "annotation_coverage": 0.0,
+      "files": 18
+    },
+    {
+      "quarter": "2013Q1",
+      "avg_complexity": 3.172170616113744,
+      "max_complexity": 12.393364928909953,
+      "avg_function_length": 15.109004739336493,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2013Q2",
+      "avg_complexity": 3.085027027027027,
+      "max_complexity": 12.522522522522523,
+      "avg_function_length": 16.000189189189186,
+      "annotation_coverage": 0.0,
+      "files": 10
+    },
+    {
+      "quarter": "2013Q3",
+      "avg_complexity": 3.0512960000000002,
+      "max_complexity": 12.696,
+      "avg_function_length": 14.580415999999998,
+      "annotation_coverage": 0.0,
+      "files": 11
+    },
+    {
+      "quarter": "2013Q4",
+      "avg_complexity": 3.184198717948718,
+      "max_complexity": 13.403846153846153,
+      "avg_function_length": 15.299493589743593,
+      "annotation_coverage": 0.0,
+      "files": 10
+    },
+    {
+      "quarter": "2014Q1",
+      "avg_complexity": 3.2276090909090907,
+      "max_complexity": 13.172727272727272,
+      "avg_function_length": 16.316899999999997,
+      "annotation_coverage": 0.0,
+      "files": 11
+    },
+    {
+      "quarter": "2014Q2",
+      "avg_complexity": 3.069581818181818,
+      "max_complexity": 13.2,
+      "avg_function_length": 15.78230909090909,
+      "annotation_coverage": 0.0,
+      "files": 9
+    },
+    {
+      "quarter": "2014Q3",
+      "avg_complexity": 3.167876923076923,
+      "max_complexity": 12.63076923076923,
+      "avg_function_length": 16.37226153846154,
+      "annotation_coverage": 0.0,
+      "files": 11
+    },
+    {
+      "quarter": "2014Q4",
+      "avg_complexity": 3.309255813953489,
+      "max_complexity": 14.19767441860465,
+      "avg_function_length": 16.05755813953488,
+      "annotation_coverage": 0.0,
+      "files": 10
+    },
+    {
+      "quarter": "2015Q1",
+      "avg_complexity": 2.488558823529412,
+      "max_complexity": 11.147058823529411,
+      "avg_function_length": 12.449441176470586,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2015Q2",
+      "avg_complexity": 3.185508771929825,
+      "max_complexity": 14.701754385964913,
+      "avg_function_length": 13.80382456140351,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2015Q3",
+      "avg_complexity": 3.2489545454545454,
+      "max_complexity": 14.5,
+      "avg_function_length": 18.82072727272727,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2015Q4",
+      "avg_complexity": 2.7623669724770643,
+      "max_complexity": 12.027522935779816,
+      "avg_function_length": 14.070091743119265,
+      "annotation_coverage": 0.0,
+      "files": 18
+    },
+    {
+      "quarter": "2016Q1",
+      "avg_complexity": 2.719128205128205,
+      "max_complexity": 12.282051282051283,
+      "avg_function_length": 14.569743589743588,
+      "annotation_coverage": 0.0,
+      "files": 9
+    },
+    {
+      "quarter": "2016Q2",
+      "avg_complexity": 3.257627906976744,
+      "max_complexity": 13.883720930232558,
+      "avg_function_length": 16.477023255813954,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2016Q3",
+      "avg_complexity": 3.3011416666666666,
+      "max_complexity": 12.366666666666667,
+      "avg_function_length": 14.987941666666664,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2016Q4",
+      "avg_complexity": 3.350508771929824,
+      "max_complexity": 14.789473684210526,
+      "avg_function_length": 15.511280701754384,
+      "annotation_coverage": 0.0,
+      "files": 10
+    },
+    {
+      "quarter": "2017Q1",
+      "avg_complexity": 2.784109090909091,
+      "max_complexity": 11.963636363636363,
+      "avg_function_length": 16.57930909090909,
+      "annotation_coverage": 0.0,
+      "files": 10
+    },
+    {
+      "quarter": "2017Q2",
+      "avg_complexity": 2.538261904761905,
+      "max_complexity": 9.104761904761904,
+      "avg_function_length": 13.155033333333332,
+      "annotation_coverage": 0.0,
+      "files": 16
+    },
+    {
+      "quarter": "2017Q3",
+      "avg_complexity": 3.5558157894736837,
+      "max_complexity": 11.026315789473685,
+      "avg_function_length": 18.47602631578948,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2017Q4",
+      "avg_complexity": 4.020727272727273,
+      "max_complexity": 14.484848484848484,
+      "avg_function_length": 19.43209090909091,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2018Q1",
+      "avg_complexity": 4.14434375,
+      "max_complexity": 15.3125,
+      "avg_function_length": 22.422406249999998,
+      "annotation_coverage": 0.0,
+      "files": 8
+    },
+    {
+      "quarter": "2018Q2",
+      "avg_complexity": 3.0169999999999995,
+      "max_complexity": 12.535714285714286,
+      "avg_function_length": 15.034035714285713,
+      "annotation_coverage": 0.0,
+      "files": 12
+    },
+    {
+      "quarter": "2018Q3",
+      "avg_complexity": 3.3979,
+      "max_complexity": 13.25,
+      "avg_function_length": 18.290450000000003,
+      "annotation_coverage": 0.0,
+      "files": 6
+    },
+    {
+      "quarter": "2018Q4",
+      "avg_complexity": 3.215718309859155,
+      "max_complexity": 11.929577464788732,
+      "avg_function_length": 15.714352112676053,
+      "annotation_coverage": 0.0,
+      "files": 15
+    },
+    {
+      "quarter": "2019Q1",
+      "avg_complexity": 4.154555555555556,
+      "max_complexity": 13.444444444444445,
+      "avg_function_length": 18.110111111111113,
+      "annotation_coverage": 0.0,
+      "files": 6
+    },
+    {
+      "quarter": "2019Q2",
+      "avg_complexity": 3.598038461538462,
+      "max_complexity": 10.961538461538462,
+      "avg_function_length": 12.42876923076923,
+      "annotation_coverage": 0.0,
+      "files": 5
+    },
+    {
+      "quarter": "2019Q3",
+      "avg_complexity": 3.0049189189189187,
+      "max_complexity": 12.0,
+      "avg_function_length": 16.409756756756757,
+      "annotation_coverage": 0.0,
+      "files": 11
+    },
+    {
+      "quarter": "2019Q4",
+      "avg_complexity": 3.0,
+      "max_complexity": 4.5,
+      "avg_function_length": 8.25,
+      "annotation_coverage": 0.0,
+      "files": 2
+    },
+    {
+      "quarter": "2020Q1",
+      "avg_complexity": 3.511333333333333,
+      "max_complexity": 15.166666666666666,
+      "avg_function_length": 15.976666666666667,
+      "annotation_coverage": 0.0,
+      "files": 5
+    },
+    {
+      "quarter": "2020Q2",
+      "avg_complexity": 4.0998,
+      "max_complexity": 17.6,
+      "avg_function_length": 17.6047,
+      "annotation_coverage": 0.0,
+      "files": 5
+    },
+    {
+      "quarter": "2020Q3",
+      "avg_complexity": 3.893,
+      "max_complexity": 15.0,
+      "avg_function_length": 24.036,
+      "annotation_coverage": 0.0,
+      "files": 1
+    },
+    {
+      "quarter": "2020Q4",
+      "avg_complexity": 3.8584615384615386,
+      "max_complexity": 11.846153846153847,
+      "avg_function_length": 17.898846153846154,
+      "annotation_coverage": 0.0,
+      "files": 4
+    },
+    {
+      "quarter": "2021Q1",
+      "avg_complexity": 3.49575,
+      "max_complexity": 16.0,
+      "avg_function_length": 19.208,
+      "annotation_coverage": 0.0,
+      "files": 3
+    },
+    {
+      "quarter": "2021Q2",
+      "avg_complexity": 4.284,
+      "max_complexity": 14.0,
+      "avg_function_length": 13.693,
+      "annotation_coverage": 0.0,
+      "files": 2
+    },
+    {
+      "quarter": "2021Q3",
+      "avg_complexity": 3.584705882352941,
+      "max_complexity": 13.0,
+      "avg_function_length": 16.68594117647059,
+      "annotation_coverage": 0.0,
+      "files": 9
+    },
+    {
+      "quarter": "2021Q4",
+      "avg_complexity": 4.4095,
+      "max_complexity": 17.571428571428573,
+      "avg_function_length": 19.595714285714287,
+      "annotation_coverage": 0.0,
+      "files": 5
+    },
+    {
+      "quarter": "2022Q1",
+      "avg_complexity": 3.265,
+      "max_complexity": 12.4375,
+      "avg_function_length": 17.004,
+      "annotation_coverage": 0.0,
+      "files": 9
+    },
+    {
+      "quarter": "2022Q2",
+      "avg_complexity": 2.884296296296296,
+      "max_complexity": 9.333333333333334,
+      "avg_function_length": 13.443444444444443,
+      "annotation_coverage": 0.0,
+      "files": 18
+    },
+    {
+      "quarter": "2022Q4",
+      "avg_complexity": 3.25,
+      "max_complexity": 5.0,
+      "avg_function_length": 10.25,
+      "annotation_coverage": 0.0,
+      "files": 2
+    },
+    {
+      "quarter": "2023Q1",
+      "avg_complexity": 1.97975,
+      "max_complexity": 5.25,
+      "avg_function_length": 12.42875,
+      "annotation_coverage": 0.0,
+      "files": 4
+    },
+    {
+      "quarter": "2023Q2",
+      "avg_complexity": 2.5157777777777777,
+      "max_complexity": 8.777777777777779,
+      "avg_function_length": 15.465333333333332,
+      "annotation_coverage": 0.0,
+      "files": 5
+    },
+    {
+      "quarter": "2023Q3",
+      "avg_complexity": 2.9180555555555556,
+      "max_complexity": 10.333333333333334,
+      "avg_function_length": 14.845944444444447,
+      "annotation_coverage": 0.0,
+      "files": 28
+    },
+    {
+      "quarter": "2023Q4",
+      "avg_complexity": 2.545363636363636,
+      "max_complexity": 8.636363636363637,
+      "avg_function_length": 11.549545454545454,
+      "annotation_coverage": 0.0,
+      "files": 3
+    },
+    {
+      "quarter": "2024Q1",
+      "avg_complexity": 3.441846153846153,
+      "max_complexity": 14.615384615384615,
+      "avg_function_length": 19.99253846153846,
+      "annotation_coverage": 0.013446153846153847,
+      "files": 4
+    },
+    {
+      "quarter": "2024Q2",
+      "avg_complexity": 3.047909090909091,
+      "max_complexity": 10.545454545454545,
+      "avg_function_length": 16.036136363636363,
+      "annotation_coverage": 0.018936363636363637,
+      "files": 7
+    },
+    {
+      "quarter": "2024Q3",
+      "avg_complexity": 3.470105263157894,
+      "max_complexity": 9.631578947368421,
+      "avg_function_length": 14.653473684210526,
+      "annotation_coverage": 0.0060526315789473685,
+      "files": 9
+    },
+    {
+      "quarter": "2024Q4",
+      "avg_complexity": 4.221,
+      "max_complexity": 10.5,
+      "avg_function_length": 15.779,
+      "annotation_coverage": 0.0,
+      "files": 2
+    },
+    {
+      "quarter": "2025Q1",
+      "avg_complexity": 4.455,
+      "max_complexity": 21.0,
+      "avg_function_length": 19.335250000000002,
+      "annotation_coverage": 0.0,
+      "files": 1
+    },
+    {
+      "quarter": "2025Q2",
+      "avg_complexity": 3.3101999999999996,
+      "max_complexity": 14.4,
+      "avg_function_length": 20.482400000000002,
+      "annotation_coverage": 0.023,
+      "files": 3
+    },
+    {
+      "quarter": "2025Q3",
+      "avg_complexity": 1.9105,
+      "max_complexity": 7.5,
+      "avg_function_length": 12.5895,
+      "annotation_coverage": 0.0,
+      "files": 2
+    },
+    {
+      "quarter": "2026Q1",
+      "avg_complexity": 3.4407391304347827,
+      "max_complexity": 10.826086956521738,
+      "avg_function_length": 16.825347826086958,
+      "annotation_coverage": 0.005,
+      "files": 12
+    },
+    {
+      "quarter": "2026Q2",
+      "avg_complexity": 3.3478620689655174,
+      "max_complexity": 11.844827586206897,
+      "avg_function_length": 16.094172413793103,
+      "annotation_coverage": 0.6639724137931033,
+      "files": 17
+    },
+    {
+      "quarter": "2026Q4",
+      "avg_complexity": 4.1795,
+      "max_complexity": 20.0,
+      "avg_function_length": 19.113,
+      "annotation_coverage": 0.86075,
+      "files": 2
+    }
+  ],
+  "file_metrics_latest": [
+    {
+      "path": "requests/auth.py",
+      "loc": 315,
+      "n_functions": 19,
+      "avg_complexity": 3.0,
+      "max_complexity": 23,
+      "annotation_coverage": 0.0
+    },
+    {
+      "path": "src/requests/auth.py",
+      "loc": 355,
+      "n_functions": 24,
+      "avg_complexity": 2.708,
+      "max_complexity": 23,
+      "annotation_coverage": 0.7632
+    },
+    {
+      "path": "src/requests/models.py",
+      "loc": 1186,
+      "n_functions": 52,
+      "avg_complexity": 4.019,
+      "max_complexity": 21,
+      "annotation_coverage": 0.7215
+    },
+    {
+      "path": "requests/models.py",
+      "loc": 1033,
+      "n_functions": 44,
+      "avg_complexity": 4.432,
+      "max_complexity": 21,
+      "annotation_coverage": 0.0
+    },
+    {
+      "path": "src/requests/adapters.py",
+      "loc": 749,
+      "n_functions": 19,
+      "avg_complexity": 4.0,
+      "max_complexity": 20,
+      "annotation_coverage": 0.7931
+    },
+    {
+      "path": "src/requests/utils.py",
+      "loc": 1165,
+      "n_functions": 47,
+      "avg_complexity": 4.34,
+      "max_complexity": 19,
+      "annotation_coverage": 1.0
+    },
+    {
+      "path": "backup.py",
+      "loc": 481,
+      "n_functions": 9,
+      "avg_complexity": 6.444,
+      "max_complexity": 19,
+      "annotation_coverage": 0.0
+    },
+    {
+      "path": "requests/adapters.py",
+      "loc": 538,
+      "n_functions": 16,
+      "avg_complexity": 3.75,
+      "max_complexity": 19,
+      "annotation_coverage": 0.0
+    },
+    {
+      "path": "requests/utils.py",
+      "loc": 1092,
+      "n_functions": 43,
+      "avg_complexity": 4.395,
+      "max_complexity": 17,
+      "annotation_coverage": 0.0
+    },
+    {
+      "path": "src/requests/sessions.py",
+      "loc": 921,
+      "n_functions": 29,
+      "avg_complexity": 3.966,
+      "max_complexity": 15,
+      "annotation_coverage": 0.7984
+    }
+  ],
+  "migrations": [
+    {
+      "sha": "1511dfa637643bae5b6111a20ecb80ec9ae26032",
+      "from_path": "requests/api.py",
+      "to_path": "requests/sessions.py",
+      "symbols": 1
+    },
+    {
+      "sha": "231e343a3b9809e82d73656d1e22ce2ec3c046b1",
+      "from_path": "requests/adapters.py",
+      "to_path": "requests/sessions.py",
+      "symbols": 1
+    },
+    {
+      "sha": "8d9bcefa9de15ed62e58ff332dc8c403d5a264ff",
+      "from_path": "requests/settings.py",
+      "to_path": "requests/api.py",
+      "symbols": 1
+    },
+    {
+      "sha": "c8ad4f0b73bb37d1eecb369142a6d267b77cc994",
+      "from_path": "requests/adapters.py",
+      "to_path": "requests/sessions.py",
+      "symbols": 1
+    }
+  ],
+  "spikes": [
+    {
+      "sha": "d63e94f552ebf77ccf45d97e5863ac46500fa2c7",
+      "removed": 235,
+      "added": 0,
+      "committed_at": "2023-08-13 21:46:13+00:00",
+      "subject": "Move to src directory (#6506)",
+      "date": "2023-08-13"
+    }
+  ]
+}

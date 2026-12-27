@@ -1,0 +1,47 @@
+{
+  "sample_commits": 300,
+  "collect_with_metrics": {
+    "commits": 300,
+    "api_deltas": 765,
+    "parse_count": 156,
+    "cache_hits": 193,
+    "elapsed_seconds": 220.1,
+    "commits_per_second": 1.363,
+    "metrics_enabled": true
+  },
+  "collect_without_metrics": {
+    "commits": 300,
+    "api_deltas": 765,
+    "parse_count": 156,
+    "cache_hits": 193,
+    "elapsed_seconds": 200.18,
+    "commits_per_second": 1.499,
+    "metrics_enabled": false
+  },
+  "parse_throughput": {
+    "files": 27,
+    "total_loc": 7141,
+    "elapsed_seconds": 0.368,
+    "files_per_second": 73.4,
+    "loc_per_second": 19412.0,
+    "median_ms_per_file": 6.38,
+    "p95_ms_per_file": 47.59,
+    "parse_failures": 1
+  },
+  "queries": {
+    "hotspots_ms": 110.0,
+    "survival_ms": 160.0,
+    "api_yearly_ms": 250.0,
+    "overview_ms": 500.0,
+    "build_all_ms": 11440.0
+  },
+  "plot": {
+    "figures": 7,
+    "elapsed_seconds": 3.34
+  },
+  "test_suite": {
+    "elapsed_seconds": 55.93,
+    "summary": ".................................                                        [100%]",
+    "returncode": 0
+  }
+}

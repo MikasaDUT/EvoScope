@@ -1,0 +1,11 @@
+{
+  "commits": 6499,
+  "py_commits": 3926,
+  "file_changes": 13469,
+  "api_deltas": 32825,
+  "metrics_rows": 6163,
+  "elapsed_seconds": 3276.81,
+  "blob_cache_hits": 9476,
+  "blob_parse_count": 4205,
+  "parse_errors": 226
+}
